@@ -1,0 +1,31 @@
+# Ren'Py generated files
+*.rpyc
+*.pyc
+*.pyo
+*~.py
+
+# Temporary files
+*.tmp
+*.temp
+
+# Log files
+errors.txt
+
+# Build files
+build/
+dist/
+
+# IDE files
+.vscode/
+
+# Android files
+android.json
+android.keystore
+bundle.keystore
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Other
+*.bak

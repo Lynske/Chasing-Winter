@@ -1,0 +1,29 @@
+2026-04-18 03:16:32 UTC
+Windows-10-10.0.19045-SP0
+Ren'Py 8.5.2.26010301
+
+Early init took 54 ms
+Loading error handling took 135 ms
+Loading script took 4558 ms
+Loading save slot metadata took 50 ms
+Loading persistent took 0 ms
+Running init code took 141 ms
+Loading analysis data took 0 ms
+Analyze and compile ATL took 8 ms
+Reloading save slot metadata took 21 ms
+Backing up script files to 'C:\\Users\\Administrator\\AppData\\Roaming/RenPy/backups\\Chasing Winter':
+Dump and make backups took 50 ms
+Cleaning cache took 0 ms
+Making clean stores took 0 ms
+Initial gc took 49 ms
+DPI scale factor: 1.250000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 188 ms
+Init translation took 1 ms
+Cleaning stores took 0 ms
+Load screen analysis took 0 ms
+Analyze screens took 24 ms
+Save screen analysis took 11 ms
+Save pyanalysis took 4 ms
+Save bytecode took 0 ms
