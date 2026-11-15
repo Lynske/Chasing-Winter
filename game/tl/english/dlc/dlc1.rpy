@@ -4096,61 +4096,61 @@ translate english strings:
 
     # game/dlc/dlc1.rpy:2
     old "Lynske"
-    new ""
+    new "Lynske"
 
     # game/dlc/dlc1.rpy:50
     old "跳过测试"
-    new ""
+    new "Skip Test"
 
     # game/dlc/dlc1.rpy:52
     old "电影效果测试"
-    new ""
+    new "Cinematic Effects Test"
 
     # game/dlc/dlc1.rpy:55
     old "文本延申测试：逐句 逐行"
-    new ""
+    new "Text Extension Test: Sentence by Sentence, Line by Line"
 
     # game/dlc/dlc1.rpy:58
     old "立绘同框测试：同框 入场 离场 抖动 暗淡"
-    new ""
+    new "Character Sprite Test: Together, Enter, Exit, Shake, Dim"
 
     # game/dlc/dlc1.rpy:61
     old "ui测试：名称文本轮廓"
-    new ""
+    new "UI Test: Name Text Outline"
 
     # game/dlc/dlc1.rpy:64
     old "画面效果测试：多种（震动 下雪 随机文字）"
-    new ""
+    new "Visual Effects Test: Shake, Snow, Random Text"
 
     # game/dlc/dlc1.rpy:67
     old "转场效果测试 多种（睁眼闭眼 动态波浪）"
-    new ""
+    new "Transition Test: Eyes Opening and Closing, Animated Waves"
 
     # game/dlc/dlc1.rpy:70
     old "迷你游戏"
-    new ""
+    new "Minigames"
 
     # game/dlc/dlc1.rpy:223
     old "跳过测试（返回上一步只需要滚动鼠标）"
-    new ""
+    new "Skip Test (scroll the mouse to go back)"
 
     # game/dlc/dlc1.rpy:225
     old "屏幕震动 立绘震动 对话框震动"
-    new ""
+    new "Screen Shake, Sprite Shake, Dialogue Box Shake"
 
     # game/dlc/dlc1.rpy:228
     old "下雪效果"
-    new ""
+    new "Snow Effect"
 
     # game/dlc/dlc1.rpy:231
     old "随机文字"
-    new ""
+    new "Random Text"
 
     # game/dlc/dlc1.rpy:276
     old "睁眼闭眼转场效果测试"
-    new ""
+    new "Eyes Opening and Closing Transition Test"
 
     # game/dlc/dlc1.rpy:279
     old "波纹扭曲效果 柏林噪声测试"
-    new ""
+    new "Ripple Distortion and Perlin Noise Test"
 

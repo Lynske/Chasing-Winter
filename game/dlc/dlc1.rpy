@@ -1,6 +1,6 @@
 
 define a = Character(_("Lynske")  ,who_outlines=[ (6, "#000000", 0, 0) ], )
-# image FullScreen_NewtonSRing = "dlc/images/FullScreen_NewtonSRing.png"
+# image FullScreen_NewtonSRing = "dlc/images/FullScreen_NewtonSRing.webp"
 
 label dlc1_start:
 
@@ -286,7 +286,7 @@ label dlc1_test:
         label test_eye:     #睁眼闭眼转场效果测试
 
             "测试半睁眼素材是否导入"
-            show expression "images/TransitionEffect/blink.png"
+            show expression "images/TransitionEffect/blink.webp"
             "导入与否？"
 
             scene black

@@ -4096,61 +4096,61 @@ translate korean strings:
 
     # game/dlc/dlc1.rpy:2
     old "Lynske"
-    new ""
+    new "Lynske"
 
     # game/dlc/dlc1.rpy:50
     old "跳过测试"
-    new ""
+    new "테스트 건너뛰기"
 
     # game/dlc/dlc1.rpy:52
     old "电影效果测试"
-    new ""
+    new "영화 효과 테스트"
 
     # game/dlc/dlc1.rpy:55
     old "文本延申测试：逐句 逐行"
-    new ""
+    new "텍스트 확장 테스트: 문장별, 줄별"
 
     # game/dlc/dlc1.rpy:58
     old "立绘同框测试：同框 入场 离场 抖动 暗淡"
-    new ""
+    new "캐릭터 스프라이트 테스트: 동시 표시, 등장, 퇴장, 흔들림, 어둡게"
 
     # game/dlc/dlc1.rpy:61
     old "ui测试：名称文本轮廓"
-    new ""
+    new "UI 테스트: 이름 텍스트 테두리"
 
     # game/dlc/dlc1.rpy:64
     old "画面效果测试：多种（震动 下雪 随机文字）"
-    new ""
+    new "화면 효과 테스트: 흔들림, 눈, 무작위 텍스트"
 
     # game/dlc/dlc1.rpy:67
     old "转场效果测试 多种（睁眼闭眼 动态波浪）"
-    new ""
+    new "전환 효과 테스트: 눈 뜨기와 감기, 움직이는 파도"
 
     # game/dlc/dlc1.rpy:70
     old "迷你游戏"
-    new ""
+    new "미니게임"
 
     # game/dlc/dlc1.rpy:223
     old "跳过测试（返回上一步只需要滚动鼠标）"
-    new ""
+    new "테스트 건너뛰기 (마우스 휠을 굴려 이전으로 돌아가기)"
 
     # game/dlc/dlc1.rpy:225
     old "屏幕震动 立绘震动 对话框震动"
-    new ""
+    new "화면 흔들림, 스프라이트 흔들림, 대화창 흔들림"
 
     # game/dlc/dlc1.rpy:228
     old "下雪效果"
-    new ""
+    new "눈 내리는 효과"
 
     # game/dlc/dlc1.rpy:231
     old "随机文字"
-    new ""
+    new "무작위 텍스트"
 
     # game/dlc/dlc1.rpy:276
     old "睁眼闭眼转场效果测试"
-    new ""
+    new "눈 뜨기와 감기 전환 효과 테스트"
 
     # game/dlc/dlc1.rpy:279
     old "波纹扭曲效果 柏林噪声测试"
-    new ""
+    new "물결 왜곡 및 펄린 노이즈 테스트"
 

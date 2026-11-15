@@ -46,38 +46,38 @@ style prompt_text is gui_text:
 
 style bar:
     ysize gui.bar_size
-    left_bar Frame("gui/bar/left.png", gui.bar_borders, tile=gui.bar_tile)
-    right_bar Frame("gui/bar/right.png", gui.bar_borders, tile=gui.bar_tile)
+    left_bar Frame("gui/bar/left.webp", gui.bar_borders, tile=gui.bar_tile)
+    right_bar Frame("gui/bar/right.webp", gui.bar_borders, tile=gui.bar_tile)
 
 style vbar:
     xsize gui.bar_size
-    top_bar Frame("gui/bar/top.png", gui.vbar_borders, tile=gui.bar_tile)
-    bottom_bar Frame("gui/bar/bottom.png", gui.vbar_borders, tile=gui.bar_tile)
+    top_bar Frame("gui/bar/top.webp", gui.vbar_borders, tile=gui.bar_tile)
+    bottom_bar Frame("gui/bar/bottom.webp", gui.vbar_borders, tile=gui.bar_tile)
 
 style scrollbar:
     ysize gui.scrollbar_size
-    base_bar Frame("gui/scrollbar/horizontal_[prefix_]bar.png", gui.scrollbar_borders, tile=gui.scrollbar_tile)
-    thumb Frame("gui/scrollbar/horizontal_[prefix_]thumb.png", gui.scrollbar_borders, tile=gui.scrollbar_tile)
+    base_bar Frame("gui/scrollbar/horizontal_[prefix_]bar.webp", gui.scrollbar_borders, tile=gui.scrollbar_tile)
+    thumb Frame("gui/scrollbar/horizontal_[prefix_]thumb.webp", gui.scrollbar_borders, tile=gui.scrollbar_tile)
 
 style vscrollbar:
     xsize gui.scrollbar_size
-    base_bar Frame("gui/scrollbar/vertical_[prefix_]bar.png", gui.vscrollbar_borders, tile=gui.scrollbar_tile)
-    thumb Frame("gui/scrollbar/vertical_[prefix_]thumb.png", gui.vscrollbar_borders, tile=gui.scrollbar_tile)
+    base_bar Frame("gui/scrollbar/vertical_[prefix_]bar.webp", gui.vscrollbar_borders, tile=gui.scrollbar_tile)
+    thumb Frame("gui/scrollbar/vertical_[prefix_]thumb.webp", gui.vscrollbar_borders, tile=gui.scrollbar_tile)
 
 style slider:
     ysize gui.slider_size
-    base_bar Frame("gui/slider/horizontal_[prefix_]bar.png", gui.slider_borders, tile=gui.slider_tile)
-    thumb "gui/slider/horizontal_[prefix_]thumb.png"
+    base_bar Frame("gui/slider/horizontal_[prefix_]bar.webp", gui.slider_borders, tile=gui.slider_tile)
+    thumb "gui/slider/horizontal_[prefix_]thumb.webp"
 
 style vslider:
     xsize gui.slider_size
-    base_bar Frame("gui/slider/vertical_[prefix_]bar.png", gui.vslider_borders, tile=gui.slider_tile)
-    thumb "gui/slider/vertical_[prefix_]thumb.png"
+    base_bar Frame("gui/slider/vertical_[prefix_]bar.webp", gui.vslider_borders, tile=gui.slider_tile)
+    thumb "gui/slider/vertical_[prefix_]thumb.webp"
 
 
 style frame:
     padding gui.frame_borders.padding
-    background Frame("gui/frame.png", gui.frame_borders, tile=gui.frame_tile)
+    background Frame("gui/frame.webp", gui.frame_borders, tile=gui.frame_tile)
 
 
 
@@ -110,11 +110,11 @@ screen say(who, what):
             # 就选择对话框
             background ConditionSwitch(
                 "chapter_style == 'cw_textbox'",
-                    Image("gui/textbox.png", xalign=0.5, yalign=1.0),
+                    Image("gui/textbox.webp", xalign=0.5, yalign=1.0),
                 "chapter_style == 'dlc1_textbox'",
-                    Image("gui/textbox.png", xalign=0.5, yalign=1.0),
+                    Image("gui/textbox.webp", xalign=0.5, yalign=1.0),
                 "True",
-                    Image("gui/textbox.png", xalign=0.5, yalign=1.0)
+                    Image("gui/textbox.webp", xalign=0.5, yalign=1.0)
             )
 
         if who is not None:     #如果有人说话
@@ -128,7 +128,29 @@ screen say(who, what):
         # 不管说话还是不说话，都符合id为what的状态，也就是默认旁白状态
         # 在旁白状态下，没有名字出现，只有文本出现
         # 此时的文本框是默认文本框
-        text what id "what"
+        if persistent.cw_bilingual and cw_bilingual_text(what) and preferences.language not in (None, "english"):
+            text what id "what" at cw_bilingual_hidden
+            vbox:
+                xpos gui.dialogue_xpos
+                ypos gui.dialogue_ypos
+                xsize gui.dialogue_width
+                text cw_bilingual_text(what) style "say_dialogue" xpos 0 ypos 0 size 26 font "font/SourceHanSerifCN-Regular-1.otf" id "bilingual_translation" slow True slow_cps True slow_cps_multiplier 1.35
+        elif persistent.cw_bilingual and cw_bilingual_text(what):
+            vbox:
+                xpos gui.dialogue_xpos
+                ypos gui.dialogue_ypos
+                xsize gui.dialogue_width
+                spacing 5
+                if preferences.language == "english":
+                    text cw_bilingual_text(what) style "say_dialogue" xpos 0 ypos 0 size 26 font "font/SourceHanSerifCN-Regular-1.otf"
+                if preferences.language == "english":
+                    text what id "what" xpos 0 ypos 0 size 26 font "font/SourceHanSerifCN-Regular-1.otf" slow_cps_multiplier 1.35
+                else:
+                    text what id "what" xpos 0 ypos 0 size 26 font "font/SourceHanSerifCN-Regular-1.otf"
+                if preferences.language is None:
+                    text cw_bilingual_typing_text(what, cw_bilingual_text(what)) style "say_dialogue" xpos 0 ypos 0 size 26 font "font/SourceHanSerifCN-Regular-1.otf" id "bilingual_translation" slow True slow_cps True slow_cps_multiplier cw_bilingual_typing_rate(what, cw_bilingual_text(what))
+        else:
+            text what id "what"
 
         
 
@@ -142,11 +164,11 @@ screen say(who, what):
 
         # background ConditionSwitch(
         #     "chapter_style == 'cw_textbox'",
-        #         Image("gui/textbox.png", xalign=0.5, yalign=1.0),
+        #         Image("gui/textbox.webp", xalign=0.5, yalign=1.0),
         #     "chapter_style == 'dlc1_textbox'",
-        #         Image("gui/2textbox.png", xalign=0.5, yalign=1.0),
+        #         Image("gui/2textbox.webp", xalign=0.5, yalign=1.0),
         #     "True",
-        #         Image("gui/textbox.png", xalign=0.5, yalign=1.0)
+        #         Image("gui/textbox.webp", xalign=0.5, yalign=1.0)
         # )
 
 #         if who is not None:
@@ -198,7 +220,7 @@ style window:
     xfill True
     yalign gui.textbox_yalign
     ysize gui.textbox_height
-    background Image("gui/textbox.png", xalign=0.5, yalign=1.0)
+    background Image("gui/textbox.webp", xalign=0.5, yalign=1.0)
 
 style namebox:
     xpos gui.name_xpos
@@ -207,7 +229,7 @@ style namebox:
     ypos gui.name_ypos
     ysize gui.namebox_height
 
-    background Frame("gui/namebox.png", gui.namebox_borders, tile=gui.namebox_tile, xalign=gui.name_xalign)
+    background Frame("gui/namebox.webp", gui.namebox_borders, tile=gui.namebox_tile, xalign=gui.name_xalign)
     padding gui.namebox_borders.padding
 
 style say_label:
@@ -314,7 +336,14 @@ screen quick_menu():
             textbutton _("保存") action ShowMenu('save')
             textbutton _("快存") action QuickSave()
             textbutton _("快读") action QuickLoad()
-            textbutton _("设置 ") action ShowMenu('preferences')
+            textbutton _("设置 ") action Function(cw_open_settings)
+            textbutton (renpy.translate_string("配音倍速 %gx") % persistent.cw_voice_speed):
+                id "voice_speed"
+                xsize 190
+                text_xalign .5
+                text_text_align .5
+                action Function(cw_cycle_voice_speed)
+
 
 
 ## 此代码确保只要用户没有主动隐藏界面，就会在游戏中显示 quick_menu 界面。
@@ -368,7 +397,7 @@ screen navigation():
 
         textbutton _("读取游戏") action ShowMenu("load")
 
-        textbutton _("设置") action ShowMenu("preferences")
+        textbutton _("设置") id "nav_settings" action Function(cw_open_settings)
 
         # 自定义画廊
         textbutton _("画廊") action ShowMenu("gallery_screen")
@@ -402,7 +431,10 @@ screen navigation():
         if renpy.variant("pc"):
 
             ## 退出按钮在 iOS 上是被禁止使用的，在安卓和网页上也不是必要的。
-            textbutton _("退出") action Quit(confirm=not main_menu)
+            textbutton _("退出") action Quit(confirm=not main_menu):
+                id "navigation_quit"
+                text_color "#ff5c68"
+                text_hover_color "#ff9ba3"
 
 
 style navigation_button is gui_button
@@ -451,12 +483,31 @@ style navigation_button_text:
 ##
 ## https://www.renpy.cn/doc/screen_special.html#main-menu
 
+init python:
+    def cw_menu_parallax(trans, st, at):
+        mouse_x, mouse_y = renpy.get_mouse_pos()
+        target_x = (0.5 - max(0.0, min(1.0, mouse_x / float(config.screen_width)))) * 32.0
+        target_y = (0.5 - max(0.0, min(1.0, mouse_y / float(config.screen_height)))) * 18.0
+        trans.xoffset += (target_x - trans.xoffset) * 0.12
+        trans.yoffset += (target_y - trans.yoffset) * 0.12
+        return 1.0 / 30.0
+
+transform cw_main_menu_parallax:
+    xalign 0.5
+    yalign 0.5
+    zoom 1.04
+    function cw_menu_parallax
+
 screen main_menu():
 
     ## 此语句可确保替换掉任何其他菜单界面。
     tag menu
 
-    add gui.main_menu_background
+    add gui.main_menu_background at cw_main_menu_parallax id "main_menu_parallax"
+    add "snowA":
+        alpha 0.65
+    add "snowB":
+        alpha 0.45
 
     ## 此空框可使标题菜单变暗。
     # frame:
@@ -652,7 +703,7 @@ style main_menu_frame:
     xsize 420
     yfill True
 
-    background "gui/overlay/main_menu.png"
+    background "gui/overlay/main_menu.webp"
 
 style main_menu_vbox:
     xalign 1.0
@@ -740,9 +791,10 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
     use navigation
 
     textbutton _("返回"):
+        id "menu_return"
         style "return_button"
 
-        action Return()
+        action If(renpy.get_screen("voice_settings"), ShowMenu("preferences"), If(cw_settings_from_chapters and renpy.get_screen("preferences"), [SetVariable("cw_settings_from_chapters", False), ShowMenu("chapter_select_screen")], Return()))
 
     label title
 
@@ -767,7 +819,7 @@ style game_menu_outer_frame:
     bottom_padding 45
     top_padding 180
 
-    background "gui/overlay/game_menu.png"
+    background "gui/overlay/game_menu.webp"
 
 style game_menu_navigation_frame:
     xsize 420
@@ -978,7 +1030,7 @@ screen preferences():
 
     tag menu
 
-    use game_menu(_("设置"), scroll="viewport"):
+    use game_menu("", scroll="viewport"):
 
         vbox:
 
@@ -993,13 +1045,18 @@ screen preferences():
                         textbutton _("窗口") action Preference("display", "window")
                         textbutton _("全屏") action Preference("display", "fullscreen")
 
-                # 我添加的翻译
                 vbox:
                     style_prefix "radio"
-                    label _("Language")
-                    textbutton _("English") action Language("english")  #点击english按钮就读取english文件
-                    textbutton _("Chinese") action Language(None)       #点击chinses按钮就默认原本的语言
-                    textbutton _("Korean") action Language("korean")  #点击korean按钮就读取korean文件
+                    label _("文本语言")
+                    textbutton "中文" id "pref_text_language_zh" action Language(None)
+                    textbutton "English" id "pref_text_language_en" action Language("english")
+                    textbutton "Korean" id "pref_text_language_ko" action Language("korean")
+
+                vbox:
+                    style_prefix "radio"
+                    label _("配音语言")
+                    textbutton "中文" id "pref_voice_language_zh" selected persistent.cw_voice_language == "zh" action Function(cw_set_voice_language, "zh")
+                    textbutton "English" id "pref_voice_language_en" selected persistent.cw_voice_language == "en" action Function(cw_set_voice_language, "en")
 
                 vbox:
                     style_prefix "check"
@@ -1026,6 +1083,55 @@ screen preferences():
                     label _("自动前进时间")
 
                     bar value Preference("auto-forward time")
+
+                    vbox:
+                        spacing 8
+                        hbox:
+                            spacing 12
+                            textbutton _("说话配音"):
+                                xsize (320 if renpy.variant("small") else 300)
+                                text_size (34 if renpy.variant("small") else 29)
+                                style "chapter_voice_control"
+                                action [ToggleField(persistent, "cw_ai_voice"), Function(cw_stop_voice)]
+                            imagebutton:
+                                id "pref_ai_voice"
+                                yalign .5
+                                idle ("gui/voice_switch_on.webp" if persistent.cw_ai_voice else "gui/voice_switch_off.webp")
+                                hover ("gui/voice_switch_on_hover.webp" if persistent.cw_ai_voice else "gui/voice_switch_off_hover.webp")
+                                action [ToggleField(persistent, "cw_ai_voice"), Function(cw_stop_voice)]
+                            textbutton _("试听") id "pref_ai_voice_preview" style "chapter_voice_control" action Function(cw_preview_voice)
+                        hbox:
+                            spacing 12
+                            textbutton _("旁白配音"):
+                                xsize (320 if renpy.variant("small") else 300)
+                                text_size (34 if renpy.variant("small") else 29)
+                                style "chapter_voice_control"
+                                action [ToggleField(persistent, "cw_narration_voice"), Function(cw_stop_voice)]
+                            imagebutton:
+                                id "pref_narration_voice"
+                                yalign .5
+                                idle ("gui/voice_switch_on.webp" if persistent.cw_narration_voice else "gui/voice_switch_off.webp")
+                                hover ("gui/voice_switch_on_hover.webp" if persistent.cw_narration_voice else "gui/voice_switch_off_hover.webp")
+                                action [ToggleField(persistent, "cw_narration_voice"), Function(cw_stop_voice)]
+                            textbutton _("试听") id "pref_narration_voice_preview" style "chapter_voice_control" action Function(cw_preview_voice, True)
+                        hbox:
+                            spacing 12
+                            textbutton _("双语模式"):
+                                xsize (320 if renpy.variant("small") else 300)
+                                text_size (34 if renpy.variant("small") else 29)
+                                style "chapter_voice_control"
+                                action ToggleField(persistent, "cw_bilingual")
+                            imagebutton:
+                                id "pref_bilingual"
+                                yalign .5
+                                idle ("gui/voice_switch_on.webp" if persistent.cw_bilingual else "gui/voice_switch_off.webp")
+                                hover ("gui/voice_switch_on_hover.webp" if persistent.cw_bilingual else "gui/voice_switch_off_hover.webp")
+                                action ToggleField(persistent, "cw_bilingual")
+
+                        textbutton (renpy.translate_string("配音倍速：%gx") % persistent.cw_voice_speed):
+                            id "pref_voice_speed"
+                            style "chapter_voice_control"
+                            action Function(cw_cycle_voice_speed)
 
                 vbox:
 
@@ -1062,6 +1168,13 @@ screen preferences():
                             action Preference("all mute", "toggle")
                             style "mute_all_button"
 
+    text _("逐冬") id "preferences_game_title":
+        xpos 66
+        ypos 65
+        font ("font/NanumMyeongjo.ttf" if _preferences.language == "korean" else gui.interface_text_font)
+        size (52 if _preferences.language == "korean" else 70)
+        color "#ffffff"
+
 
 style pref_label is gui_label
 style pref_label_text is gui_label_text
@@ -1093,6 +1206,15 @@ style pref_label:
     top_margin gui.pref_spacing
     bottom_margin 3
 
+style radio_label:
+    top_margin 0
+
+style check_label:
+    top_margin 0
+
+style slider_label:
+    top_margin 6
+
 style pref_label_text:
     yalign 1.0
 
@@ -1104,7 +1226,9 @@ style radio_vbox:
 
 style radio_button:
     properties gui.button_properties("radio_button")
-    foreground "gui/button/radio_[prefix_]foreground.png"
+    top_padding 3
+    bottom_padding 3
+    foreground "gui/button/radio_[prefix_]foreground.webp"
 
 style radio_button_text:
     properties gui.button_text_properties("radio_button")
@@ -1114,7 +1238,9 @@ style check_vbox:
 
 style check_button:
     properties gui.button_properties("check_button")
-    foreground "gui/button/check_[prefix_]foreground.png"
+    top_padding 3
+    bottom_padding 3
+    foreground "gui/button/check_[prefix_]foreground.webp"
 
 style check_button_text:
     properties gui.button_text_properties("check_button")
@@ -1405,7 +1531,7 @@ screen confirm(message, yes_action, no_action):
 
     style_prefix "confirm"
 
-    add "gui/overlay/confirm.png"
+    add "gui/overlay/confirm.webp"
 
     frame:
 
@@ -1436,7 +1562,7 @@ style confirm_button is gui_medium_button
 style confirm_button_text is gui_medium_button_text
 
 style confirm_frame:
-    background Frame([ "gui/confirm_frame.png", "gui/frame.png"], gui.confirm_frame_borders, tile=gui.frame_tile)
+    background Frame([ "gui/confirm_frame.webp", "gui/frame.webp"], gui.confirm_frame_borders, tile=gui.frame_tile)
     padding gui.confirm_frame_borders.padding
     xalign .5
     yalign .5
@@ -1495,7 +1621,7 @@ style skip_triangle is skip_text
 
 style skip_frame:
     ypos gui.skip_ypos
-    background Frame("gui/skip.png", gui.skip_frame_borders, tile=gui.frame_tile)
+    background Frame("gui/skip.webp", gui.skip_frame_borders, tile=gui.frame_tile)
     padding gui.skip_frame_borders.padding
 
 style skip_text:
@@ -1537,7 +1663,7 @@ style notify_text is gui_text
 style notify_frame:
     ypos gui.notify_ypos
 
-    background Frame("gui/notify.png", gui.notify_frame_borders, tile=gui.frame_tile)
+    background Frame("gui/notify.webp", gui.notify_frame_borders, tile=gui.frame_tile)
     padding gui.notify_frame_borders.padding
 
 style notify_text:
@@ -1618,7 +1744,7 @@ style nvl_window:
     xfill True
     yfill True
 
-    background "gui/nvl.png"
+    background "gui/nvl.webp"
     padding gui.nvl_borders.padding
 
 style nvl_entry:
@@ -1688,32 +1814,36 @@ screen quick_menu():
             textbutton _("回退") action Rollback()
             textbutton _("快进") action Skip() alternate Skip(fast=True, confirm=True)
             textbutton _("自动") action Preference("auto-forward", "toggle")
+            textbutton (renpy.translate_string("配音倍速 %gx") % persistent.cw_voice_speed):
+                id "voice_speed_touch"
+                text_size (30 if renpy.variant("small") else 28)
+                action Function(cw_cycle_voice_speed)
             textbutton _("菜单") action ShowMenu()
 
 ###以下是无视了手机版的一些约束
 # style window:
 #     variant "small"
-#     background "gui/phone/textbox.png"
+#     background "gui/phone/textbox.webp"
 
 # style radio_button:
 #     variant "small"
-#     foreground "gui/phone/button/radio_[prefix_]foreground.png"
+#     foreground "gui/phone/button/radio_[prefix_]foreground.webp"
 
 # style check_button:
 #     variant "small"
-#     foreground "gui/phone/button/check_[prefix_]foreground.png"
+#     foreground "gui/phone/button/check_[prefix_]foreground.webp"
 
 # style nvl_window:
 #     variant "small"
-#     background "gui/phone/nvl.png"
+#     background "gui/phone/nvl.webp"
 
 # style main_menu_frame:
 #     variant "small"
-#     background "gui/phone/overlay/main_menu.png"
+#     background "gui/phone/overlay/main_menu.webp"
 
 # style game_menu_outer_frame:
 #     variant "small"
-#     background "gui/phone/overlay/game_menu.png"
+#     background "gui/phone/overlay/game_menu.webp"
 
 # style game_menu_navigation_frame:
 #     variant "small"
@@ -1730,38 +1860,38 @@ screen quick_menu():
 # style bar:
 #     variant "small"
 #     ysize gui.bar_size
-#     left_bar Frame("gui/phone/bar/left.png", gui.bar_borders, tile=gui.bar_tile)
-#     right_bar Frame("gui/phone/bar/right.png", gui.bar_borders, tile=gui.bar_tile)
+#     left_bar Frame("gui/phone/bar/left.webp", gui.bar_borders, tile=gui.bar_tile)
+#     right_bar Frame("gui/phone/bar/right.webp", gui.bar_borders, tile=gui.bar_tile)
 
 # style vbar:
 #     variant "small"
 #     xsize gui.bar_size
-#     top_bar Frame("gui/phone/bar/top.png", gui.vbar_borders, tile=gui.bar_tile)
-#     bottom_bar Frame("gui/phone/bar/bottom.png", gui.vbar_borders, tile=gui.bar_tile)
+#     top_bar Frame("gui/phone/bar/top.webp", gui.vbar_borders, tile=gui.bar_tile)
+#     bottom_bar Frame("gui/phone/bar/bottom.webp", gui.vbar_borders, tile=gui.bar_tile)
 
 # style scrollbar:
 #     variant "small"
 #     ysize gui.scrollbar_size
-#     base_bar Frame("gui/phone/scrollbar/horizontal_[prefix_]bar.png", gui.scrollbar_borders, tile=gui.scrollbar_tile)
-#     thumb Frame("gui/phone/scrollbar/horizontal_[prefix_]thumb.png", gui.scrollbar_borders, tile=gui.scrollbar_tile)
+#     base_bar Frame("gui/phone/scrollbar/horizontal_[prefix_]bar.webp", gui.scrollbar_borders, tile=gui.scrollbar_tile)
+#     thumb Frame("gui/phone/scrollbar/horizontal_[prefix_]thumb.webp", gui.scrollbar_borders, tile=gui.scrollbar_tile)
 
 # style vscrollbar:
 #     variant "small"
 #     xsize gui.scrollbar_size
-#     base_bar Frame("gui/phone/scrollbar/vertical_[prefix_]bar.png", gui.vscrollbar_borders, tile=gui.scrollbar_tile)
-#     thumb Frame("gui/phone/scrollbar/vertical_[prefix_]thumb.png", gui.vscrollbar_borders, tile=gui.scrollbar_tile)
+#     base_bar Frame("gui/phone/scrollbar/vertical_[prefix_]bar.webp", gui.vscrollbar_borders, tile=gui.scrollbar_tile)
+#     thumb Frame("gui/phone/scrollbar/vertical_[prefix_]thumb.webp", gui.vscrollbar_borders, tile=gui.scrollbar_tile)
 
 # style slider:
 #     variant "small"
 #     ysize gui.slider_size
-#     base_bar Frame("gui/phone/slider/horizontal_[prefix_]bar.png", gui.slider_borders, tile=gui.slider_tile)
-#     thumb "gui/phone/slider/horizontal_[prefix_]thumb.png"
+#     base_bar Frame("gui/phone/slider/horizontal_[prefix_]bar.webp", gui.slider_borders, tile=gui.slider_tile)
+#     thumb "gui/phone/slider/horizontal_[prefix_]thumb.webp"
 
 # style vslider:
 #     variant "small"
 #     xsize gui.slider_size
-#     base_bar Frame("gui/phone/slider/vertical_[prefix_]bar.png", gui.vslider_borders, tile=gui.slider_tile)
-#     thumb "gui/phone/slider/vertical_[prefix_]thumb.png"
+#     base_bar Frame("gui/phone/slider/vertical_[prefix_]bar.webp", gui.vslider_borders, tile=gui.slider_tile)
+#     thumb "gui/phone/slider/vertical_[prefix_]thumb.webp"
 
 # style slider_vbox:
 #     variant "small"
@@ -1849,7 +1979,7 @@ screen navigation_preset_1():
             xanchor 0.5
             yanchor 0.5
 
-        textbutton _("设置") action ShowMenu("preferences"):
+        textbutton _("设置") action Function(cw_open_settings):
             text_size 31
             style "mainmenu_button"
             at mainmenu_button_zoom_atl
@@ -1900,6 +2030,9 @@ screen navigation_preset_1():
 
         if renpy.variant("pc"):
             textbutton _("退出") action Quit(confirm=not main_menu):
+                id "main_menu_quit"
+                text_color "#ff5c68"
+                text_hover_color "#ff9ba3"
                 text_size 31
                 style "mainmenu_button"
                 at mainmenu_button_zoom_atl

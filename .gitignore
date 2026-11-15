@@ -29,3 +29,26 @@ Thumbs.db
 
 # Other
 *.bak
+
+# Runtime data stays local
+game/cache/
+game/saves/
+*.save
+*.rpymc
+log.txt
+traceback.txt
+
+# Files reconstructed from upload chunks
+game/audio/menu_bgm.opus
+game/music/LDD_CHFB_02_yesterday.opus
+game/music/Lo-Fi Astronaut - Analog ( LoFi , Hopeful ).opus
+game/music/Lo-Fi Astronaut - Autumn In The Air ( LoFi , Nostalgic ).opus
+game/music/Mark Lingard - are we there yet_forgotten ideas.opus
+game/music/Mark Lingard - are you awake_forgotten ideas.opus
+game/music/dark-ambient-music-354475.opus
+game/music/fast-on-the-move-195830.opus
+game/music/lofi-lofi-song-2-434695.opus
+game/music/peace-of-mind-calm-ambient-music-341056.opus
+game/music/reflected-light-147979.opus
+game/music/sound2/aircraft-fly-over-23772.opus
+game/music/sound2/airplane-atmos-22955.opus

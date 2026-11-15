@@ -15,7 +15,7 @@ label start:
     window auto
 
     # 显示一个背景。此处默认显示占位图，但您也可以在图片目录添加一个文件
-    # （命名为 bg room.png 或 bg room.jpg）来显示。
+    # （命名为 bg room.webp 或 bg room.jpg）来显示。
     # scene black # 设置背景为黑色，此处默认显示占位图。现在用不着了
 
     #笔记代码

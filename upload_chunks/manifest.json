@@ -1,0 +1,187 @@
+[
+  {
+    "path": "game/audio/menu_bgm.opus",
+    "size": 2125542,
+    "sha256": "d85d6aa283fa3fd1e62062f43a51eea4fdecdedcdb25d50930fac9c8f12f0fcd",
+    "parts": [
+      "upload_chunks/chasing-winter/item-01-001.b64",
+      "upload_chunks/chasing-winter/item-01-002.b64",
+      "upload_chunks/chasing-winter/item-01-003.b64",
+      "upload_chunks/chasing-winter/item-01-004.b64",
+      "upload_chunks/chasing-winter/item-01-005.b64"
+    ]
+  },
+  {
+    "path": "game/music/LDD_CHFB_02_yesterday.opus",
+    "size": 2906264,
+    "sha256": "79b3b3198bd64578e0233ab155779c2b77981cae45e7982187953cdfb966e266",
+    "parts": [
+      "upload_chunks/chasing-winter/item-02-001.b64",
+      "upload_chunks/chasing-winter/item-02-002.b64",
+      "upload_chunks/chasing-winter/item-02-003.b64",
+      "upload_chunks/chasing-winter/item-02-004.b64",
+      "upload_chunks/chasing-winter/item-02-005.b64",
+      "upload_chunks/chasing-winter/item-02-006.b64",
+      "upload_chunks/chasing-winter/item-02-007.b64"
+    ]
+  },
+  {
+    "path": "game/music/Lo-Fi Astronaut - Analog ( LoFi , Hopeful ).opus",
+    "size": 2297106,
+    "sha256": "7875615adb5e70889b26fed022992800071ebf4960376d0c2d9e6801031eaca2",
+    "parts": [
+      "upload_chunks/chasing-winter/item-03-001.b64",
+      "upload_chunks/chasing-winter/item-03-002.b64",
+      "upload_chunks/chasing-winter/item-03-003.b64",
+      "upload_chunks/chasing-winter/item-03-004.b64",
+      "upload_chunks/chasing-winter/item-03-005.b64",
+      "upload_chunks/chasing-winter/item-03-006.b64"
+    ]
+  },
+  {
+    "path": "game/music/Lo-Fi Astronaut - Autumn In The Air ( LoFi , Nostalgic ).opus",
+    "size": 3011876,
+    "sha256": "5ac07b4a18a288c15fa618672b56994a2fb0690c66215825b39d3bca2cb8d15d",
+    "parts": [
+      "upload_chunks/chasing-winter/item-04-001.b64",
+      "upload_chunks/chasing-winter/item-04-002.b64",
+      "upload_chunks/chasing-winter/item-04-003.b64",
+      "upload_chunks/chasing-winter/item-04-004.b64",
+      "upload_chunks/chasing-winter/item-04-005.b64",
+      "upload_chunks/chasing-winter/item-04-006.b64",
+      "upload_chunks/chasing-winter/item-04-007.b64"
+    ]
+  },
+  {
+    "path": "game/music/Mark Lingard - are we there yet_forgotten ideas.opus",
+    "size": 6274481,
+    "sha256": "ec01a3d0819b5024603495786c0f76315a21126940e18e07ce4bc0fae6701738",
+    "parts": [
+      "upload_chunks/chasing-winter/item-05-001.b64",
+      "upload_chunks/chasing-winter/item-05-002.b64",
+      "upload_chunks/chasing-winter/item-05-003.b64",
+      "upload_chunks/chasing-winter/item-05-004.b64",
+      "upload_chunks/chasing-winter/item-05-005.b64",
+      "upload_chunks/chasing-winter/item-05-006.b64",
+      "upload_chunks/chasing-winter/item-05-007.b64",
+      "upload_chunks/chasing-winter/item-05-008.b64",
+      "upload_chunks/chasing-winter/item-05-009.b64",
+      "upload_chunks/chasing-winter/item-05-010.b64",
+      "upload_chunks/chasing-winter/item-05-011.b64",
+      "upload_chunks/chasing-winter/item-05-012.b64",
+      "upload_chunks/chasing-winter/item-05-013.b64",
+      "upload_chunks/chasing-winter/item-05-014.b64"
+    ]
+  },
+  {
+    "path": "game/music/Mark Lingard - are you awake_forgotten ideas.opus",
+    "size": 5665102,
+    "sha256": "bff396ecbb70249445fac2e677a57ecfb91e0fbdb6bb87f0f7b53da3de108de0",
+    "parts": [
+      "upload_chunks/chasing-winter/item-06-001.b64",
+      "upload_chunks/chasing-winter/item-06-002.b64",
+      "upload_chunks/chasing-winter/item-06-003.b64",
+      "upload_chunks/chasing-winter/item-06-004.b64",
+      "upload_chunks/chasing-winter/item-06-005.b64",
+      "upload_chunks/chasing-winter/item-06-006.b64",
+      "upload_chunks/chasing-winter/item-06-007.b64",
+      "upload_chunks/chasing-winter/item-06-008.b64",
+      "upload_chunks/chasing-winter/item-06-009.b64",
+      "upload_chunks/chasing-winter/item-06-010.b64",
+      "upload_chunks/chasing-winter/item-06-011.b64",
+      "upload_chunks/chasing-winter/item-06-012.b64",
+      "upload_chunks/chasing-winter/item-06-013.b64"
+    ]
+  },
+  {
+    "path": "game/music/dark-ambient-music-354475.opus",
+    "size": 2125542,
+    "sha256": "88f6f88b0f80beac59aa89f2f74e4529d86ad5a35a4679a4de91baabc3909127",
+    "parts": [
+      "upload_chunks/chasing-winter/item-07-001.b64",
+      "upload_chunks/chasing-winter/item-07-002.b64",
+      "upload_chunks/chasing-winter/item-07-003.b64",
+      "upload_chunks/chasing-winter/item-07-004.b64",
+      "upload_chunks/chasing-winter/item-07-005.b64"
+    ]
+  },
+  {
+    "path": "game/music/fast-on-the-move-195830.opus",
+    "size": 1908643,
+    "sha256": "9fdb0244f10b87444231bba6d808a9a80659487b930f66fd0b5096a5c79d0dca",
+    "parts": [
+      "upload_chunks/chasing-winter/item-08-001.b64",
+      "upload_chunks/chasing-winter/item-08-002.b64",
+      "upload_chunks/chasing-winter/item-08-003.b64",
+      "upload_chunks/chasing-winter/item-08-004.b64",
+      "upload_chunks/chasing-winter/item-08-005.b64"
+    ]
+  },
+  {
+    "path": "game/music/lofi-lofi-song-2-434695.opus",
+    "size": 3381764,
+    "sha256": "842a9226f365389bfade11cbee6bd377516698caaf00162b5ef4a204919beab7",
+    "parts": [
+      "upload_chunks/chasing-winter/item-09-001.b64",
+      "upload_chunks/chasing-winter/item-09-002.b64",
+      "upload_chunks/chasing-winter/item-09-003.b64",
+      "upload_chunks/chasing-winter/item-09-004.b64",
+      "upload_chunks/chasing-winter/item-09-005.b64",
+      "upload_chunks/chasing-winter/item-09-006.b64",
+      "upload_chunks/chasing-winter/item-09-007.b64",
+      "upload_chunks/chasing-winter/item-09-008.b64"
+    ]
+  },
+  {
+    "path": "game/music/peace-of-mind-calm-ambient-music-341056.opus",
+    "size": 2060739,
+    "sha256": "849d38178de413517c94ba62ff78f76ae292f346ed368fcf7705ef5a88595cbe",
+    "parts": [
+      "upload_chunks/chasing-winter/item-10-001.b64",
+      "upload_chunks/chasing-winter/item-10-002.b64",
+      "upload_chunks/chasing-winter/item-10-003.b64",
+      "upload_chunks/chasing-winter/item-10-004.b64",
+      "upload_chunks/chasing-winter/item-10-005.b64"
+    ]
+  },
+  {
+    "path": "game/music/reflected-light-147979.opus",
+    "size": 4221960,
+    "sha256": "459b33fcc3a8f1337aba1806dd9b705fe4f066d95f801bb33628d74b5fb94af9",
+    "parts": [
+      "upload_chunks/chasing-winter/item-11-001.b64",
+      "upload_chunks/chasing-winter/item-11-002.b64",
+      "upload_chunks/chasing-winter/item-11-003.b64",
+      "upload_chunks/chasing-winter/item-11-004.b64",
+      "upload_chunks/chasing-winter/item-11-005.b64",
+      "upload_chunks/chasing-winter/item-11-006.b64",
+      "upload_chunks/chasing-winter/item-11-007.b64",
+      "upload_chunks/chasing-winter/item-11-008.b64",
+      "upload_chunks/chasing-winter/item-11-009.b64",
+      "upload_chunks/chasing-winter/item-11-010.b64"
+    ]
+  },
+  {
+    "path": "game/music/sound2/aircraft-fly-over-23772.opus",
+    "size": 2128904,
+    "sha256": "74b00fd04c5097ecad5d22d409d2a2c5c1295766bcb47bf607cc03a25fc72873",
+    "parts": [
+      "upload_chunks/chasing-winter/item-12-001.b64",
+      "upload_chunks/chasing-winter/item-12-002.b64",
+      "upload_chunks/chasing-winter/item-12-003.b64",
+      "upload_chunks/chasing-winter/item-12-004.b64",
+      "upload_chunks/chasing-winter/item-12-005.b64"
+    ]
+  },
+  {
+    "path": "game/music/sound2/airplane-atmos-22955.opus",
+    "size": 1782931,
+    "sha256": "4bee22a7a9d6770d70a8dc18b627f26920e027d638a818f20bdd08666adbcee3",
+    "parts": [
+      "upload_chunks/chasing-winter/item-13-001.b64",
+      "upload_chunks/chasing-winter/item-13-002.b64",
+      "upload_chunks/chasing-winter/item-13-003.b64",
+      "upload_chunks/chasing-winter/item-13-004.b64"
+    ]
+  }
+]

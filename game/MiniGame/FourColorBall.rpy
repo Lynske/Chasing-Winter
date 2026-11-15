@@ -377,22 +377,22 @@ screen arena_screen:
     # 信息面板：显示游戏状态（生命值也在这里显示，双重保障）
     frame style "arena_info_frame":
         vbox:
-            text f"游戏时间: {game.t:.1f}秒" color "#FFFFFF" size 14
-            text f"道具数量: {len(game.items)}" color "#FFFFFF" size 14
-            text "阵营：红蓝联军 VS 绿黄联军" color "#FFFFFF" size 14
+            text (_("游戏时间: {time:.1f}秒").format(time=game.t)) color "#FFFFFF" size 14
+            text (_("道具数量: {count}").format(count=len(game.items))) color "#FFFFFF" size 14
+            text _("阵营：红蓝联军 VS 绿黄联军") color "#FFFFFF" size 14
             for b in game.balls:
                 if b.hp > 0:
-                    text f"{b.color}球血量: {int(b.hp)}/{b.max_hp}" color "#FFFFFF" size 12
+                    text (_("{color}球血量: {hp}/{max_hp}").format(color=_(b.color), hp=int(b.hp), max_hp=b.max_hp)) color "#FFFFFF" size 12
 
 # ===== 参数选择界面 =====
 screen param_screen:
     frame style "param_frame":
         vbox style "param_vbox":
-            text "弹跳球竞技场" style "param_text" size 36
-            text "选择游戏参数" style "param_text" size 24
+            text _("弹跳球竞技场") style "param_text" size 36
+            text _("选择游戏参数") style "param_text" size 24
 
             hbox style "param_hbox":
-                textbutton "固定参数" style "param_button":
+                textbutton _("固定参数") style "param_button":
                     action [
                         Function(game.setup, False), 
                         Hide("param_screen"), 
@@ -400,7 +400,7 @@ screen param_screen:
                         Jump("loop")
                     ]
 
-                textbutton "随机参数" style "param_button":
+                textbutton _("随机参数") style "param_button":
                     action [
                         Function(game.setup, True), 
                         Hide("param_screen"), 

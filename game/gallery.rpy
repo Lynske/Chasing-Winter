@@ -1,46 +1,49 @@
 ### 自定义画廊————————————————————————————————————————————————————————————————————————
 ## 步驟1，定义图片 ###################
-image cg_ed = "images/gallery/cg_ed.png"
-image cg_sky = "images/gallery/cg_sky.png"
-image cg_mall = "images/gallery/cg_mall.png"
-image cg4_breakdown = "images/gallery/cg4_breakdown.png"
+image cg_ed = "images/gallery/cg_ed.webp"
+image cg_sky = "images/gallery/cg_sky.webp"
+image cg_mall = "images/gallery/cg_mall.webp"
+image cg4_breakdown = "images/gallery/cg4_breakdown.webp"
 image cg_savelives:
-    "images/gallery/cg_savelives.PNG"
+    "images/gallery/cg_savelives.webp"
     xsize 1980
     ysize 1080
 
-# image cg_ed_thumb = "images/gallery/cg_ed_thumb.png"
-# image cg_sky_thumb = "images/gallery/cg_sky_thumb.png"
-# image cg_mall_thumb = "images/gallery/cg_mall_thumb.png"
-# image cg4_breakdown_thumb = "images/gallery/cg4_breakdown_thumb.png"
-# image cg_savelives_thumb = "images/gallery/cg_savelives_thumb.png"  
+# image cg_ed_thumb = "images/gallery/cg_ed_thumb.webp"
+# image cg_sky_thumb = "images/gallery/cg_sky_thumb.webp"
+# image cg_mall_thumb = "images/gallery/cg_mall_thumb.webp"
+# image cg4_breakdown_thumb = "images/gallery/cg4_breakdown_thumb.webp"
+# image cg_savelives_thumb = "images/gallery/cg_savelives_thumb.webp"
 
 image cg_ed_thumb:
-    "images/gallery/cg_ed.png"
+    "images/gallery/cg_ed.webp"
     xsize 624
     ysize 341
 image cg_sky_thumb:
-    "images/gallery/cg_sky.png"
+    "images/gallery/cg_sky.webp"
     xsize 624
     ysize 341
 image cg_mall_thumb: 
-    "images/gallery/cg_mall.png"
+    "images/gallery/cg_mall.webp"
     xsize 624
     ysize 341
 image cg4_breakdown_thumb: 
-    "images/gallery/cg4_breakdown.png"
+    "images/gallery/cg4_breakdown.webp"
     xsize 624
     ysize 341
 image cg_savelives_thumb: 
-    "images/gallery/cg_savelives.png"  
+    "images/gallery/cg_savelives.webp"
     xsize 624
     ysize 341
 
-image locked = "images/gallery/locked.png"
+image locked:
+    "images/gallery/locked.webp"
+    xsize 624
+    ysize 341
 
 #此处就当看不见
-# image ChapterBox_1 = "images/ChapterBox/ChapterBox_1.png"  # 第一章盒子图
-# image ChapterBox_1_thumb = "images/ChapterBox/ChapterBox_1_thumb.png"  # 第一章盒子图
+# image ChapterBox_1 = "images/ChapterBox/ChapterBox_1.webp"  # 第一章盒子图
+# image ChapterBox_1_thumb = "images/ChapterBox/ChapterBox_1_thumb.webp"  # 第一章盒子图
 
 # 步骤2，创建Gallery对象。###################
 init python:
@@ -134,7 +137,7 @@ style gallery_vbox:
 
 #     tag menu    #这个界面会替换掉其他菜单界面,避免界面重叠。
 
-#     #add "gui/main_menu.png"     #画面界面的背景图，默认
+#     #add "gui/main_menu.webp"     #画面界面的背景图，默认
     
 #     vbox:           #vbox画面垂直布局，如果想横向排列，就改为hbox
 #         xalign 0.5  #居中

@@ -60,7 +60,7 @@ init python:
                     + self.direction * random.randint(90, 250)
                 ) % 360
 
-                renpy.play("audio/pop.wav")  # 播放命中音效
+                renpy.play(impact)  # 播放命中音效（复用 script_define.rpy 中的 impact）
 
                 # 命中成功：短促、轻微震动（手感确认）
                 trigger_gamepad_vibration(
@@ -144,75 +144,83 @@ init python:
 # ——
 
     # 新增震动——————————————————————————————————————————
-    from ctypes import wintypes
-    import threading
-    import time
-    import ctypes
-
-    # ------------------------------------------------------------
-    # 尝试加载不同版本的 XInput DLL（按优先级）
-    # ------------------------------------------------------------
+    # 注意：ctypes/XInput 依赖 Windows 桌面环境；Web（Emscripten）平台没有 _ctypes 模块，
+    #       因此将整段实现包裹在 try/except 中，不支持时自动退化为无震动。
     try:
-        _xinput = ctypes.windll.xinput1_4
-    except:
+        from ctypes import wintypes
+        import threading
+        import time
+        import ctypes
+
+        # ------------------------------------------------------------
+        # 尝试加载不同版本的 XInput DLL（按优先级）
+        # ------------------------------------------------------------
         try:
-            _xinput = ctypes.windll.xinput1_3
+            _xinput = ctypes.windll.xinput1_4
         except:
             try:
-                _xinput = ctypes.windll.xinput9_1_0
+                _xinput = ctypes.windll.xinput1_3
             except:
-                _xinput = None  # 没有可用的 XInput
+                try:
+                    _xinput = ctypes.windll.xinput9_1_0
+                except:
+                    _xinput = None  # 没有可用的 XInput
 
-    # ------------------------------------------------------------
-    # XInput 震动结构体定义
-    # ------------------------------------------------------------
-    class XINPUT_VIBRATION(ctypes.Structure):
-        _fields_ = [
-            ("wLeftMotorSpeed", wintypes.WORD),   # 左马达（低频）
-            ("wRightMotorSpeed", wintypes.WORD),  # 右马达（高频）
-        ]
+        # ------------------------------------------------------------
+        # XInput 震动结构体定义
+        # ------------------------------------------------------------
+        class XINPUT_VIBRATION(ctypes.Structure):
+            _fields_ = [
+                ("wLeftMotorSpeed", wintypes.WORD),   # 左马达（低频）
+                ("wRightMotorSpeed", wintypes.WORD),  # 右马达（高频）
+            ]
 
-    # ------------------------------------------------------------
-    # 绑定 XInputSetState 函数
-    # ------------------------------------------------------------
-    if _xinput:
-        _XInputSetState = _xinput.XInputSetState
-        _XInputSetState.argtypes = [
-            wintypes.DWORD,
-            ctypes.POINTER(XINPUT_VIBRATION),
-        ]
-        _XInputSetState.restype = wintypes.DWORD
+        # ------------------------------------------------------------
+        # 绑定 XInputSetState 函数
+        # ------------------------------------------------------------
+        if _xinput:
+            _XInputSetState = _xinput.XInputSetState
+            _XInputSetState.argtypes = [
+                wintypes.DWORD,
+                ctypes.POINTER(XINPUT_VIBRATION),
+            ]
+            _XInputSetState.restype = wintypes.DWORD
 
-    # ------------------------------------------------------------
-    # 对外调用的手柄震动函数
-    # duration : 震动时长（秒）
-    # strength : 强度（0.0 ~ 1.0）
-    # ------------------------------------------------------------
-    def trigger_gamepad_vibration(duration, strength=1.0):
-        # 没有 XInput 时直接返回，不报错
-        if _xinput is None:
-            return
-
-        # 将强度映射到 XInput 的 0~65535
-        motor_power = int(max(0.0, min(1.0, strength)) * 65535)
-        vibration = XINPUT_VIBRATION(motor_power, motor_power)
-
-        # 遍历 0~3 号手柄，找到第一个已连接的
-        for index in range(4):
-            if _XInputSetState(index, ctypes.byref(vibration)) == 0:
-                # 使用线程在指定时间后关闭震动
-                def stop_vibration():
-                    time.sleep(duration)
-                    _XInputSetState(
-                        index,
-                        ctypes.byref(XINPUT_VIBRATION(0, 0))
-                    )
-
-                threading.Thread(
-                    target=stop_vibration,
-                    daemon=True
-                ).start()
+        # ------------------------------------------------------------
+        # 对外调用的手柄震动函数
+        # duration : 震动时长（秒）
+        # strength : 强度（0.0 ~ 1.0）
+        # ------------------------------------------------------------
+        def trigger_gamepad_vibration(duration, strength=1.0):
+            # 没有 XInput 时直接返回，不报错
+            if _xinput is None:
                 return
+
+            # 将强度映射到 XInput 的 0~65535
+            motor_power = int(max(0.0, min(1.0, strength)) * 65535)
+            vibration = XINPUT_VIBRATION(motor_power, motor_power)
+
+            # 遍历 0~3 号手柄，找到第一个已连接的
+            for index in range(4):
+                if _XInputSetState(index, ctypes.byref(vibration)) == 0:
+                    # 使用线程在指定时间后关闭震动
+                    def stop_vibration():
+                        time.sleep(duration)
+                        _XInputSetState(
+                            index,
+                            ctypes.byref(XINPUT_VIBRATION(0, 0))
+                        )
+
+                    threading.Thread(
+                        target=stop_vibration,
+                        daemon=True
+                    ).start()
+                    return
+
+    except Exception:
+        # Web（Emscripten）等没有 ctypes 的平台：震动不可用，提供空实现避免报错
+        def trigger_gamepad_vibration(duration, strength=1.0):
+            return
 
 # ——
 # ——

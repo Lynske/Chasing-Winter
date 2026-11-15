@@ -88,122 +88,122 @@ define strangerpeople = Character(_("路人"))
 #########################################################################################
 ##【小渔头像】————————————————————————————————————————————
 # 定义小渔头像
-image side Yuxiao = "images/my_avatar/Yuxiao_calm.png"      # 默认平静
-image side Yuxiao calm = "images/my_avatar/Yuxiao_calm.png"      # 平静
-image side Yuxiao poor = "images/my_avatar/Yuxiao_poor.png"      # 落魄
-image side Yuxiao awkward = "images/my_avatar/Yuxiao_awkward.png" # 尴尬
-image side Yuxiao nervous = "images/my_avatar/Yuxiao_nervous.png" # 紧张
-image side Yuxiao cry = "images/my_avatar/Yuxiao_cry.png"        # 哭泣
-image side Yuxiao avert = "images/my_avatar/Yuxiao_avert.png"    # 移开视线
-image side Yuxiao sad = "images/my_avatar/Yuxiao_sad.png"        # 伤心
-image side Yuxiao angry = "images/my_avatar/Yuxiao_angry.png"    # 生气
-image side Yuxiao smile = "images/my_avatar/Yuxiao_smile.png"    # 微笑
-image side Yuxiao like = "images/my_avatar/Yuxiao_like.png"      # 喜欢
-image side Yuxiao shock = "images/my_avatar/Yuxiao_shock.png"      # 震惊
+image side Yuxiao = "images/my_avatar/Yuxiao_calm.webp"      # 默认平静
+image side Yuxiao calm = "images/my_avatar/Yuxiao_calm.webp"      # 平静
+image side Yuxiao poor = "images/my_avatar/Yuxiao_poor.webp"      # 落魄
+image side Yuxiao awkward = "images/my_avatar/Yuxiao_awkward.webp" # 尴尬
+image side Yuxiao nervous = "images/my_avatar/Yuxiao_nervous.webp" # 紧张
+image side Yuxiao cry = "images/my_avatar/Yuxiao_cry.webp"        # 哭泣
+image side Yuxiao avert = "images/my_avatar/Yuxiao_avert.webp"    # 移开视线
+image side Yuxiao sad = "images/my_avatar/Yuxiao_sad.webp"        # 伤心
+image side Yuxiao angry = "images/my_avatar/Yuxiao_angry.webp"    # 生气
+image side Yuxiao smile = "images/my_avatar/Yuxiao_smile.webp"    # 微笑
+image side Yuxiao like = "images/my_avatar/Yuxiao_like.webp"      # 喜欢
+image side Yuxiao shock = "images/my_avatar/Yuxiao_shock.webp"      # 震惊
 
 ##【小虚立绘】————————————————————————————————————————————
 #开放系表情
-image Xu = "images/xu_illustration/Xu_open_calm.png" #开朗-平静 #默认
+image Xu = "images/xu_illustration/Xu_open_calm.webp" #开朗-平静 #默认
 # image Xu:
-#     "images/xu_illustration/Xu_open_calm.png"
+#     "images/xu_illustration/Xu_open_calm.webp"
 #     zoom 2.0
 #     ypos 0.5
-image Xu calm = "images/xu_illustration/Xu_open_calm.png" #开朗-平静
-image Xu cry = "images/xu_illustration/Xu_open_cry.png" #开朗-哭泣
-image Xu enjoy = "images/xu_illustration/Xu_open_enjoy.png" #开朗-愉悦
-image Xu laugh = "images/xu_illustration/Xu_open_laugh.png" #开朗-大笑
-image Xu ridicule = "images/xu_illustration/Xu_open_ridicule.png" #开朗-嘲讽
-image Xu sad = "images/xu_illustration/Xu_open_sad.png" #开朗-难过
-image Xu smile = "images/xu_illustration/Xu_open_smile.png" #开朗-微笑
-image Xu ze = "images/xu_illustration/Xu_open_ze.png" #开朗-吃瘪==
-image Xu shock = "images/xu_illustration/Xu_open_shock.png" #开朗-震惊
+image Xu calm = "images/xu_illustration/Xu_open_calm.webp" #开朗-平静
+image Xu cry = "images/xu_illustration/Xu_open_cry.webp" #开朗-哭泣
+image Xu enjoy = "images/xu_illustration/Xu_open_enjoy.webp" #开朗-愉悦
+image Xu laugh = "images/xu_illustration/Xu_open_laugh.webp" #开朗-大笑
+image Xu ridicule = "images/xu_illustration/Xu_open_ridicule.webp" #开朗-嘲讽
+image Xu sad = "images/xu_illustration/Xu_open_sad.webp" #开朗-难过
+image Xu smile = "images/xu_illustration/Xu_open_smile.webp" #开朗-微笑
+image Xu ze = "images/xu_illustration/Xu_open_ze.webp" #开朗-吃瘪==
+image Xu shock = "images/xu_illustration/Xu_open_shock.webp" #开朗-震惊
 #神秘系表情
-image Xu calm2 = "images/xu_illustration/Xu_mysterious_calm.png" #神秘-平静
-image Xu cry2 = "images/xu_illustration/Xu_mysterious_cry.png" #神秘-哭泣
-image Xu enjoy2 = "images/xu_illustration/Xu_mysterious_enjoy.png" #神秘-愉悦
-image Xu laugh2 = "images/xu_illustration/Xu_mysterious_laugh.png" #神秘-大笑
-image Xu ridicule2 = "images/xu_illustration/Xu_mysterious_ridicule.png" #神秘-嘲讽
-image Xu sad2 = "images/xu_illustration/Xu_mysterious_sad.png" #神秘-难过
-image Xu smile2 = "images/xu_illustration/Xu_mysterious_smile.png" #神秘-微笑
-image Xu ze2 = "images/xu_illustration/Xu_mysterious_ze.png" #神秘-吃瘪==
-image Xu shock2 = "images/xu_illustration/Xu_mysterious_shock.png" #神秘-震惊
+image Xu calm2 = "images/xu_illustration/Xu_mysterious_calm.webp" #神秘-平静
+image Xu cry2 = "images/xu_illustration/Xu_mysterious_cry.webp" #神秘-哭泣
+image Xu enjoy2 = "images/xu_illustration/Xu_mysterious_enjoy.webp" #神秘-愉悦
+image Xu laugh2 = "images/xu_illustration/Xu_mysterious_laugh.webp" #神秘-大笑
+image Xu ridicule2 = "images/xu_illustration/Xu_mysterious_ridicule.webp" #神秘-嘲讽
+image Xu sad2 = "images/xu_illustration/Xu_mysterious_sad.webp" #神秘-难过
+image Xu smile2 = "images/xu_illustration/Xu_mysterious_smile.webp" #神秘-微笑
+image Xu ze2 = "images/xu_illustration/Xu_mysterious_ze.webp" #神秘-吃瘪==
+image Xu shock2 = "images/xu_illustration/Xu_mysterious_shock.webp" #神秘-震惊
 #特殊表情
-image Xu black = "images/xu_illustration/Xu_black.png" #黑发
-image Xu eerie = "images/xu_illustration/Xu_eerie.png" #诡异
-image Xu sinister2 = "images/xu_illustration/Xu_sinister.png" #神秘-阴险
+image Xu black = "images/xu_illustration/Xu_black.webp" #黑发
+image Xu eerie = "images/xu_illustration/Xu_eerie.webp" #诡异
+image Xu sinister2 = "images/xu_illustration/Xu_sinister.webp" #神秘-阴险
 
 # 【沈悦林立绘】————————————————————————————————————————————
 #羽绒服
-image lin = "images/lin_illustration/lin_downjacket_say.png" #羽绒服 默认
-image lin say = "images/lin_illustration/lin_downjacket_say.png" #羽绒服 说话
-image lin calm = "images/lin_illustration/lin_downjacket_calm.png" #羽绒服 平静
-image lin smile = "images/lin_illustration/lin_downjacket_smile.png" #羽绒服 微笑
-image lin like = "images/lin_illustration/lin_downjacket_like.png" #羽绒服 喜欢
-image lin silence = "images/lin_illustration/lin_downjacket_silence.png" #羽绒服 沉默……
-image lin ridicule = "images/lin_illustration/lin_downjacket_ridicule.png" #羽绒服 嘲讽
-image lin disgust = "images/lin_illustration/lin_downjacket_disgust.png" #羽绒服 厌恶
-image lin speechless = "images/lin_illustration/lin_downjacket_speechless.png" #羽绒服 无语……
-image lin rollEyes = "images/lin_illustration/lin_downjacket_rollEyes.png" #羽绒服 翻白眼
+image lin = "images/lin_illustration/lin_downjacket_say.webp" #羽绒服 默认
+image lin say = "images/lin_illustration/lin_downjacket_say.webp" #羽绒服 说话
+image lin calm = "images/lin_illustration/lin_downjacket_calm.webp" #羽绒服 平静
+image lin smile = "images/lin_illustration/lin_downjacket_smile.webp" #羽绒服 微笑
+image lin like = "images/lin_illustration/lin_downjacket_like.webp" #羽绒服 喜欢
+image lin silence = "images/lin_illustration/lin_downjacket_silence.webp" #羽绒服 沉默……
+image lin ridicule = "images/lin_illustration/lin_downjacket_ridicule.webp" #羽绒服 嘲讽
+image lin disgust = "images/lin_illustration/lin_downjacket_disgust.webp" #羽绒服 厌恶
+image lin speechless = "images/lin_illustration/lin_downjacket_speechless.webp" #羽绒服 无语……
+image lin rollEyes = "images/lin_illustration/lin_downjacket_rollEyes.webp" #羽绒服 翻白眼
 #长袖
-image lin say2 = "images/lin_illustration/lin_longsleeves_say.png" #长袖 说说话
-image lin calm2 = "images/lin_illustration/lin_longsleeves_calm.png" #长袖 平静静
-image lin smile2 = "images/lin_illustration/lin_longsleeves_smile.png" #长袖 微微笑
-image lin like2 = "images/lin_illustration/lin_longsleeves_like.png" #长袖 喜喜欢
-image lin silence2 = "images/lin_illustration/lin_longsleeves_silence.png" #长袖 沉默……
-image lin ridicule2 = "images/lin_illustration/lin_longsleeves_ridicule.png" #长袖 嘲嘲讽
-image lin disgust2 = "images/lin_illustration/lin_longsleeves_disgust.png" #长袖 厌厌恶
-image lin speechless2 = "images/lin_illustration/lin_longsleeves_speechless.png" #长袖 无语……
-image lin rollEyes2 = "images/lin_illustration/lin_longsleeves_rollEyes.png" #长袖 翻白眼
+image lin say2 = "images/lin_illustration/lin_longsleeves_say.webp" #长袖 说说话
+image lin calm2 = "images/lin_illustration/lin_longsleeves_calm.webp" #长袖 平静静
+image lin smile2 = "images/lin_illustration/lin_longsleeves_smile.webp" #长袖 微微笑
+image lin like2 = "images/lin_illustration/lin_longsleeves_like.webp" #长袖 喜喜欢
+image lin silence2 = "images/lin_illustration/lin_longsleeves_silence.webp" #长袖 沉默……
+image lin ridicule2 = "images/lin_illustration/lin_longsleeves_ridicule.webp" #长袖 嘲嘲讽
+image lin disgust2 = "images/lin_illustration/lin_longsleeves_disgust.webp" #长袖 厌厌恶
+image lin speechless2 = "images/lin_illustration/lin_longsleeves_speechless.webp" #长袖 无语……
+image lin rollEyes2 = "images/lin_illustration/lin_longsleeves_rollEyes.webp" #长袖 翻白眼
 
 # 【苏尘立绘】
 #冬天卫衣
-image suchen = "images/suchen_illustration/suchen_smile.png" #卫衣 默认
-image suchen smile = "images/suchen_illustration/suchen_smile.png" #卫衣微笑
+image suchen = "images/suchen_illustration/suchen_smile.webp" #卫衣 默认
+image suchen smile = "images/suchen_illustration/suchen_smile.webp" #卫衣微笑
 
  
 ### 【音乐与音效】#########################################################################################
 #########################################################################################
 ## 定义音乐————————————————————————————————————————————
-define bg_music = "music/LDD_CHFB_02_yesterday.mp3" # 空灵+更长鸣+孤寂，更适合开头
-define leisurely_music = "music/Lo-Fi Astronaut - Analog ( LoFi , Hopeful ).mp3" # 悠闲+散步
-define leisurelyAir_music = "music/Lo-Fi Astronaut - Autumn In The Air ( LoFi , Nostalgic ).mp3" # 悠闲+散步2
-define aid = "music/fast-on-the-move-195830.mp3" # 急救
-define track = "music/miyagisama-timex27s-ticking-cinematic-energetic-urgent-8819.mp3" # 急救
-define happy_comedy1 = "music/whimsical-awkward-comic-music-278379.mp3" # 搞笑1 钢琴
-define happy_comedy2 = "music/whimsical-comic-awkward-music-249671.mp3" # 搞笑2 拉琴
-define Ambient_warmth = "music/reflected-light-147979.mp3" # 氛围 温暖
-define Ambient_slow = "music/dark-ambient-music-354475.mp3" # 氛围 缓慢
-define Ambient_Contemplation = "music/peace-of-mind-calm-ambient-music-341056.mp3" # 氛围 逐日
-define psychology_horror_1 = "music/Mark Lingard - are we there yet_forgotten ideas.mp3" # 心理1逐渐崩溃
-define psychology_gloomy_2 = "music/Mark Lingard - are you awake_forgotten ideas.mp3" # 心情2阴沉（不用了）
-define sad_accusation = "music/lofi-lofi-song-2-434695.mp3" # 伤心+争吵+小虚控诉
+define bg_music = "music/LDD_CHFB_02_yesterday.opus" # 空灵+更长鸣+孤寂，更适合开头
+define leisurely_music = "music/Lo-Fi Astronaut - Analog ( LoFi , Hopeful ).opus" # 悠闲+散步
+define leisurelyAir_music = "music/Lo-Fi Astronaut - Autumn In The Air ( LoFi , Nostalgic ).opus" # 悠闲+散步2
+define aid = "music/fast-on-the-move-195830.opus" # 急救
+define track = "music/miyagisama-timex27s-ticking-cinematic-energetic-urgent-8819.opus" # 急救
+define happy_comedy1 = "music/whimsical-awkward-comic-music-278379.opus" # 搞笑1 钢琴
+define happy_comedy2 = "music/whimsical-comic-awkward-music-249671.opus" # 搞笑2 拉琴
+define Ambient_warmth = "music/reflected-light-147979.opus" # 氛围 温暖
+define Ambient_slow = "music/dark-ambient-music-354475.opus" # 氛围 缓慢
+define Ambient_Contemplation = "music/peace-of-mind-calm-ambient-music-341056.opus" # 氛围 逐日
+define psychology_horror_1 = "music/Mark Lingard - are we there yet_forgotten ideas.opus" # 心理1逐渐崩溃
+define psychology_gloomy_2 = "music/Mark Lingard - are you awake_forgotten ideas.opus" # 心情2阴沉（不用了）
+define sad_accusation = "music/lofi-lofi-song-2-434695.opus" # 伤心+争吵+小虚控诉
 ## 定义音效————————————————————————————————————————————
 # 定义音效1
-define wind_long = "music/sound/wind-blowing-457954.mp3" # 悠长的风吹
-define impact = "music/sound/balloon-bop-medium-228519.mp3" # 转折音效 暂时没有Street_traffic_flow
-define Street_traffic_flow = "music/sound/night-city-side-street-with-passing-cars-and-distant-urban-ambience-339223.mp3"
-define river_waves = "music/sound/tennessee-river-waves-30613.mp3" # 河流声
-define meow = "music/sound/cat-meow-sound-383823.mp3" # 猫叫声
-define Terrifying_short = "music/sound/hit-watchtower-399087.mp3" #恐怖一小段：
+define wind_long = "music/sound/wind-blowing-457954.opus" # 悠长的风吹
+define impact = "music/sound/balloon-bop-medium-228519.opus" # 转折音效 暂时没有Street_traffic_flow
+define Street_traffic_flow = "music/sound/night-city-side-street-with-passing-cars-and-distant-urban-ambience-339223.opus"
+define river_waves = "music/sound/tennessee-river-waves-30613.opus" # 河流声
+define meow = "music/sound/cat-meow-sound-383823.opus" # 猫叫声
+define Terrifying_short = "music/sound/hit-watchtower-399087.opus" #恐怖一小段：
 # 定义音效2
-define flowing_river = "music/sound2/flowing-river-water-459072.mp3" #河流
-define flowing_water = "music/sound2/flowing-water-345171.mp3" #小溪
-define elevator_ding = "music/sound2/elevator-ding-at-arenco-tower-dubai-38520.mp3" #电梯叮
-define open_the_door = "music/sound2/open-the-iron-door-103723.mp3" #生锈的铁门开门声
-define phone_vibration = "music/sound2/phone-vibration-96623.mp3" #手机震动
-define tinnitus = "music/sound2/tinnitus-7048.mp3" #耳鸣
-define telephone = "music/sound2/telephone-ring-129620.mp3" #电话
-define table_bang = "music/sound2/table-bang-96849.mp3" #砰！拍桌子
-define Dog_bark_angry = "music/sound2/dog-bark-sound-450454.mp3" #狗叫 狂叫
-define Dog_afraid = "music/sound2/dog-full-suite-22434.mp3" #狗叫 哀鸣
-define Aircraft_roar = "music/sound2/aircraft-fly-over-23772.mp3" #飞机飞过的轰鸣
-define Aircraft_roar2 = "music/sound2/aircraft-fly-over-23772_cut_46sec.mp3" #飞机飞过的轰鸣（剪辑版）
-define footsteps = "music/sound2/concrete-footsteps-1-6265.mp3" #脚步声
-define group_laughing = "music/sound2/small-group-laughing-6192.mp3" #一群笑声
-define crash_grass = "music/sound2/crash-6711.mp3" #玻璃破坏
-define crash_wood = "music/sound2/car-crash-sound-effect-376874.mp3" #木头破坏
-define crash_wood2 = "music/sound2/car-crash-sound-376882.mp3" #撞击木头
-define Airplane_long = "music/sound2/airplane-atmos-22955.mp3" #持久飞机音
+define flowing_river = "music/sound2/flowing-river-water-459072.opus" #河流
+define flowing_water = "music/sound2/flowing-water-345171.opus" #小溪
+define elevator_ding = "music/sound2/elevator-ding-at-arenco-tower-dubai-38520.opus" #电梯叮
+define open_the_door = "music/sound2/open-the-iron-door-103723.opus" #生锈的铁门开门声
+define phone_vibration = "music/sound2/phone-vibration-96623.opus" #手机震动
+define tinnitus = "music/sound2/tinnitus-7048.opus" #耳鸣
+define telephone = "music/sound2/telephone-ring-129620.opus" #电话
+define table_bang = "music/sound2/table-bang-96849.opus" #砰！拍桌子
+define Dog_bark_angry = "music/sound2/dog-bark-sound-450454.opus" #狗叫 狂叫
+define Dog_afraid = "music/sound2/dog-full-suite-22434.opus" #狗叫 哀鸣
+define Aircraft_roar = "music/sound2/aircraft-fly-over-23772.opus" #飞机飞过的轰鸣
+define Aircraft_roar2 = "music/sound2/aircraft-fly-over-23772_cut_46sec.opus" #飞机飞过的轰鸣（剪辑版）
+define footsteps = "music/sound2/concrete-footsteps-1-6265.opus" #脚步声
+define group_laughing = "music/sound2/small-group-laughing-6192.opus" #一群笑声
+define crash_grass = "music/sound2/crash-6711.opus" #玻璃破坏
+define crash_wood = "music/sound2/car-crash-sound-effect-376874.opus" #木头破坏
+define crash_wood2 = "music/sound2/car-crash-sound-376882.opus" #撞击木头
+define Airplane_long = "music/sound2/airplane-atmos-22955.opus" #持久飞机音
 
 ### 【背景与立绘】#########################################################################################
 #########################################################################################
@@ -212,81 +212,81 @@ define Airplane_long = "music/sound2/airplane-atmos-22955.mp3" #持久飞机音
 #    yanchor -120 # 设置图片的锚点为(x: 0, y: -120)
 ##【背景】————————————————————————————————————————————
 # 定义横背景
-image Alley = "images/screen_1/Alley.png"                               # 小巷
-image Alley_powderblue_3 = "images/screen_1/Alley_powderblue_3.png"     # 浅灰蓝色小巷3号场景
-image Apartment = "images/screen_1/Apartment.png"                       # 公寓
-image Home_me = "images/screen_1/Home_me.png"                           # 我的家
-image Home_Xu = "images/screen_1/Home_Xu.png"                           # 徐的家
-image Night_athleticsfield = "images/screen_1/Night_athleticsfield.png" # 夜晚的运动场
-image Night_fog = "images/screen_1/Night_fog.png"                       # 夜晚的雾景
-image Night_school = "images/screen_1/Night_school.png"                 # 夜晚的学校
-image Open_space = "images/screen_1/Open_space.png"                     # 开阔空间
-image Riverbank = "images/screen_1/Riverbank.png"                       # 河岸
-image Riverside_1 = "images/screen_1/Riverside_1.png"                   # 河边1号场景
-image Riverside_2 = "images/screen_1/Riverside_2.png"                   # 河边2号场景
-image Riverside_3 = "images/screen_1/Riverside_3.png"                   # 河边3号场景
-image Rooftop = "images/screen_1/Rooftop.png"                           # 屋顶
-image School_classrooms = "images/screen_1/School_classrooms.png"       # 学校教室
-image School_main = "images/screen_1/School_main.png"                   # 学校主场景
-image Snow_1 = "images/screen_1/Snow_1.png"                             # 雪景1号场景
-image Street_main_1 = "images/screen_1/Street_main_1.png"               # 主街道1号场景
-image Street_yellow_2 = "images/screen_1/Street_yellow_2.png"           # 黄色调街道2号场景
-image Thinking_bird = "images/screen_1/Thinking_bird.png"               # 思绪-飞鸟
-image Thinking_dusk = "images/screen_1/Thinking_dusk.png"               # 思绪-黄昏
-image Thinking_Newtonsring = "images/screen_1/Thinking_Newtonsring.png" # 思绪-牛顿环
-image Thinking_sky = "images/screen_1/Thinking_sky.png"                 # 思绪-天空
-image Village_bright_193105 = "images/screen_1/Village_bright_193105.png"           # 村庄-明亮版（193105）
-image Village_darkness_193047 = "images/screen_1/Village_darkness_193047.png"       # 村庄-黑暗版（193047）
-image Village_dog = "images/screen_1/Village_dog.png"                               # 村庄-有狗的场景
-image Village_ricefield_193951 = "images/screen_1/Village_ricefield_193951.png"     # 村庄-稻田（193951）
-image Village_ricefield2_194809 = "images/screen_1/Village_ricefield2_194809.png"   # 村庄-稻田2号（194809）
-image Mall_shop = "images/screen_1/Mall_shop.png"                       # 超市
-image Mall_elevator = "images/screen_1/Mall_elevator.png"               # 电梯
-image Mall_elevatorInside = "images/screen_1/Mall_elevatorInside.png"   # 电梯内
-image Mall_escalator_futi = "images/screen_1/Mall_escalator_futi.png"   # 扶梯
-image Mall_cashier = "images/screen_1/Mall_cashier.png"                 # 收银台
-image Riverside_4_weather1 = "images/screen_1/Riverside_4_weather1.png" # 河边4号场景-天气1
-image Riverside_4_weather2 = "images/screen_1/Riverside_4_weather2.png" # 河边4号场景-天气2
-image Riverside_5_daytime = "images/screen_1/Riverside_5_daytime.png"  # 河边5号场景-白天
-image Alley_daytime = "images/screen_1/Alley_daytime.png"               # 小巷-白天
-image School_lake = "images/screen_1/School_lake.png"                   # 学校湖泊
-image Street_city_4 = "images/screen_1/Street_city_4.png"               # 城市街道4号场景
+image Alley = "images/screen_1/Alley.webp"                               # 小巷
+image Alley_powderblue_3 = "images/screen_1/Alley_powderblue_3.webp"     # 浅灰蓝色小巷3号场景
+image Apartment = "images/screen_1/Apartment.webp"                       # 公寓
+image Home_me = "images/screen_1/Home_me.webp"                           # 我的家
+image Home_Xu = "images/screen_1/Home_Xu.webp"                           # 徐的家
+image Night_athleticsfield = "images/screen_1/Night_athleticsfield.webp" # 夜晚的运动场
+image Night_fog = "images/screen_1/Night_fog.webp"                       # 夜晚的雾景
+image Night_school = "images/screen_1/Night_school.webp"                 # 夜晚的学校
+image Open_space = "images/screen_1/Open_space.webp"                     # 开阔空间
+image Riverbank = "images/screen_1/Riverbank.webp"                       # 河岸
+image Riverside_1 = "images/screen_1/Riverside_1.webp"                   # 河边1号场景
+image Riverside_2 = "images/screen_1/Riverside_2.webp"                   # 河边2号场景
+image Riverside_3 = "images/screen_1/Riverside_3.webp"                   # 河边3号场景
+image Rooftop = "images/screen_1/Rooftop.webp"                           # 屋顶
+image School_classrooms = "images/screen_1/School_classrooms.webp"       # 学校教室
+image School_main = "images/screen_1/School_main.webp"                   # 学校主场景
+image Snow_1 = "images/screen_1/Snow_1.webp"                             # 雪景1号场景
+image Street_main_1 = "images/screen_1/Street_main_1.webp"               # 主街道1号场景
+image Street_yellow_2 = "images/screen_1/Street_yellow_2.webp"           # 黄色调街道2号场景
+image Thinking_bird = "images/screen_1/Thinking_bird.webp"               # 思绪-飞鸟
+image Thinking_dusk = "images/screen_1/Thinking_dusk.webp"               # 思绪-黄昏
+image Thinking_Newtonsring = "images/screen_1/Thinking_Newtonsring.webp" # 思绪-牛顿环
+image Thinking_sky = "images/screen_1/Thinking_sky.webp"                 # 思绪-天空
+image Village_bright_193105 = "images/screen_1/Village_bright_193105.webp"           # 村庄-明亮版（193105）
+image Village_darkness_193047 = "images/screen_1/Village_darkness_193047.webp"       # 村庄-黑暗版（193047）
+image Village_dog = "images/screen_1/Village_dog.webp"                               # 村庄-有狗的场景
+image Village_ricefield_193951 = "images/screen_1/Village_ricefield_193951.webp"     # 村庄-稻田（193951）
+image Village_ricefield2_194809 = "images/screen_1/Village_ricefield2_194809.webp"   # 村庄-稻田2号（194809）
+image Mall_shop = "images/screen_1/Mall_shop.webp"                       # 超市
+image Mall_elevator = "images/screen_1/Mall_elevator.webp"               # 电梯
+image Mall_elevatorInside = "images/screen_1/Mall_elevatorInside.webp"   # 电梯内
+image Mall_escalator_futi = "images/screen_1/Mall_escalator_futi.webp"   # 扶梯
+image Mall_cashier = "images/screen_1/Mall_cashier.webp"                 # 收银台
+image Riverside_4_weather1 = "images/screen_1/Riverside_4_weather1.webp" # 河边4号场景-天气1
+image Riverside_4_weather2 = "images/screen_1/Riverside_4_weather2.webp" # 河边4号场景-天气2
+image Riverside_5_daytime = "images/screen_1/Riverside_5_daytime.webp"  # 河边5号场景-白天
+image Alley_daytime = "images/screen_1/Alley_daytime.webp"               # 小巷-白天
+image School_lake = "images/screen_1/School_lake.webp"                   # 学校湖泊
+image Street_city_4 = "images/screen_1/Street_city_4.webp"               # 城市街道4号场景
 # 定义透明竖背景
-image TransparentVertical_Apartment = "images/screen_2/TransparentVertical_Apartment.png"
-image TransparentVertical_OtherYards = "images/screen_2/TransparentVertical_OtherYards.png"
-image TransparentVertical_ShcoolStairs = "images/screen_2/TransparentVertical_ShcoolStairs.png"
-image TransparentVertical_VillageSign = "images/screen_2/TransparentVertical_VillageSign.png"
-image TransparentVertical_fly = "images/screen_2/TransparentVertical_fly.png"
+image TransparentVertical_Apartment = "images/screen_2/TransparentVertical_Apartment.webp"
+image TransparentVertical_OtherYards = "images/screen_2/TransparentVertical_OtherYards.webp"
+image TransparentVertical_ShcoolStairs = "images/screen_2/TransparentVertical_ShcoolStairs.webp"
+image TransparentVertical_VillageSign = "images/screen_2/TransparentVertical_VillageSign.webp"
+image TransparentVertical_fly = "images/screen_2/TransparentVertical_fly.webp"
 # 定义全屏背景
-image FullScreen_NewtonSRing = "images/screen_2/FullScreen_NewtonSRing.png"
-image FullScreen_NightSnow = "images/screen_2/FullScreen_NightSnow.png"
-image FullScreen_StreetSnow = "images/screen_2/FullScreen_StreetSnow.png"
-image FullScreen_ThinkingBird = "images/screen_2/FullScreen_ThinkingBird.png"
-image FullScreen_Rooftop = "images/screen_2/FullScreen_Rooftop.png"
+image FullScreen_NewtonSRing = "images/screen_2/FullScreen_NewtonSRing.webp"
+image FullScreen_NightSnow = "images/screen_2/FullScreen_NightSnow.webp"
+image FullScreen_StreetSnow = "images/screen_2/FullScreen_StreetSnow.webp"
+image FullScreen_ThinkingBird = "images/screen_2/FullScreen_ThinkingBird.webp"
+image FullScreen_Rooftop = "images/screen_2/FullScreen_Rooftop.webp"
 ## 定义物品图片
 # 定义phone1
-image phone1_1 = "images/other/phone1/phone1_1.png" # 小渔：小虚出来玩吗？
-image phone1_2 = "images/other/phone1/phone1_2.png" # 小渔：黑猫不见了，可以出来帮我找找吗？
-image phone1_3 = "images/other/phone1/phone1_3.png" # 小渔：（海狮meme）
+image phone1_1 = "images/other/phone1/phone1_1.webp" # 小渔：小虚出来玩吗？
+image phone1_2 = "images/other/phone1/phone1_2.webp" # 小渔：黑猫不见了，可以出来帮我找找吗？
+image phone1_3 = "images/other/phone1/phone1_3.webp" # 小渔：（海狮meme）
 # 定义phone2
-image phone2a = "images/other/phone2/phone2a.png"  # "20条小虚的消息，5条苏尘的消息，2条陈间客的消息。"
-image phone2b = "images/other/phone2/phone2b.png"  # "看了眼手机消息。小虚35条。2条未接电话。"
+image phone2a = "images/other/phone2/phone2a.webp"  # "20条小虚的消息，5条苏尘的消息，2条陈间客的消息。"
+image phone2b = "images/other/phone2/phone2b.webp"  # "看了眼手机消息。小虚35条。2条未接电话。"
 # 定义phone3
-image phone3_1 = "images/other/phone3/phone3-1.png"  # 小渔：小虚出来散步吗？
-image phone3_2 = "images/other/phone3/phone3-2.png"  # 小虚：不好意思啊小渔，最近我爸的工程这边缺人手，我得过去帮他忙。
-image phone3_3 = "images/other/phone3/phone3-3.png"  # 小渔：有空吗？
-image phone3_4 = "images/other/phone3/phone3-4.png"  # 小虚：同事那边有点事，不好意思啊
-image phone3_5 = "images/other/phone3/phone3-5.png"  # 小虚：明晚应该可以！要去哪玩？
-image phone3_6 = "images/other/phone3/phone3-6.png"  # 小渔：我想去吃海底捞
-image phone3_7 = "images/other/phone3/phone3-7.png"  # 小虚：好wwww！！！！
-image phone3_8 = "images/other/phone3/phone3-8.png"  # 小渔：不是说今晚的吗？
-image phone3_9 = "images/other/phone3/phone3-9.png"  # 小虚：真的超级抱歉！我要回老家一趟
+image phone3_1 = "images/other/phone3/phone3-1.webp"  # 小渔：小虚出来散步吗？
+image phone3_2 = "images/other/phone3/phone3-2.webp"  # 小虚：不好意思啊小渔，最近我爸的工程这边缺人手，我得过去帮他忙。
+image phone3_3 = "images/other/phone3/phone3-3.webp"  # 小渔：有空吗？
+image phone3_4 = "images/other/phone3/phone3-4.webp"  # 小虚：同事那边有点事，不好意思啊
+image phone3_5 = "images/other/phone3/phone3-5.webp"  # 小虚：明晚应该可以！要去哪玩？
+image phone3_6 = "images/other/phone3/phone3-6.webp"  # 小渔：我想去吃海底捞
+image phone3_7 = "images/other/phone3/phone3-7.webp"  # 小虚：好wwww！！！！
+image phone3_8 = "images/other/phone3/phone3-8.webp"  # 小渔：不是说今晚的吗？
+image phone3_9 = "images/other/phone3/phone3-9.webp"  # 小虚：真的超级抱歉！我要回老家一趟
 
 
 ##其他图片
 ### 图标定义
 image ctc:
-    "images/other/ctc.png"
+    "images/other/ctc.webp"
     ypos 7
     block:
         linear 1.0 alpha 0.0

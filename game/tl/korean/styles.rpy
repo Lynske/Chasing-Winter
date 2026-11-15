@@ -223,3 +223,9 @@ translate korean style hbox:
 
 
 
+
+translate korean style chapter_voice_control_text:
+    font "font/NanumMyeongjo.ttf"
+
+translate korean style chapter_language_item_text:
+    font "font/NanumMyeongjo.ttf"

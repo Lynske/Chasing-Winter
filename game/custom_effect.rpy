@@ -349,7 +349,7 @@ init -1 python:
 # /
 
 ### 自定义 睁眼闭眼效果——————————————————————————————————————————————————————————————
-image blink = "images/TransitionEffect/blink.png"
+image blink = "images/TransitionEffect/blink.webp"
 
 init python:
     def eyewarp(x):
@@ -358,15 +358,15 @@ init python:
     ## ImageDissolve(image, time, ramplen=8, reverse=False, alpha=True, time_warp=None)
     ## 参数: 图片名字（image）, 转场所用时间（time）, 色彩蔓延(ramp)步长, 剩下的参数解释请看文档。
     ## https://www.renpy.cn/doc/transitions.html
-    eye_open = ImageDissolve("images/TransitionEffect/blink.png", .5, ramplen=128, reverse=False, time_warp=eyewarp)
-    eye_shut = ImageDissolve("images/TransitionEffect/blink.png", .5, ramplen=128, reverse=True, time_warp=eyewarp)
+    eye_open = ImageDissolve("images/TransitionEffect/blink.webp", .5, ramplen=128, reverse=False, time_warp=eyewarp)
+    eye_shut = ImageDissolve("images/TransitionEffect/blink.webp", .5, ramplen=128, reverse=True, time_warp=eyewarp)
 
     ## 可以写一个函数方便调节转场所用时间
     def eye_open_with_time(t):
-        return ImageDissolve("images/TransitionEffect/blink.png", t, ramplen=128, reverse=False, time_warp=eyewarp)
+        return ImageDissolve("images/TransitionEffect/blink.webp", t, ramplen=128, reverse=False, time_warp=eyewarp)
     ## 可以写一个函数方便调节转场所用时间
     def eye_shut_with_time(t):
-        return ImageDissolve("images/TransitionEffect/blink.png", t, ramplen=128, reverse=True, time_warp=eyewarp)
+        return ImageDissolve("images/TransitionEffect/blink.webp", t, ramplen=128, reverse=True, time_warp=eyewarp)
 
     # 通用多重转场定义
     # 逻辑：从旧场景(False) 闭眼到 黑色("black")，然后在新场景(True)和黑色之间反复
@@ -470,9 +470,9 @@ init python:
 
 ### 定义波浪转场——————————————————————————————————————————————————————————————
 # 最基础的
-# define PerlinNoise = ImageDissolve("images/TransitionEffect/PerlinNoise.png", 2.0, ramplen=128)
+# define PerlinNoise = ImageDissolve("images/TransitionEffect/PerlinNoise.webp", 2.0, ramplen=128)
 
-# ImageDissolve 是基于蒙版图片（你的 PerlinNoise.png）进行混合的：
+# ImageDissolve 是基于蒙版图片（你的 PerlinNoise.webp）进行混合的：
 # 蒙版的「白色区域」会优先显示目标图（下一张图，scene 新切换的图）
 # 蒙版的「黑色区域」会优先显示原视图（上一张图，切换前的图）
 # 开启 reverse=True 会反转这个对应关系，正好满足你的需求。
@@ -484,7 +484,7 @@ init python:
         # alpha=False 是关键：它强制转场不透明
         # 这样就是“上一张图”和“下一张图”直接混合，不会出现黑底
         return ImageDissolve(
-            "images/TransitionEffect/PerlinNoise.png"
+            "images/TransitionEffect/PerlinNoise.webp"
             , time = 1.0
             , ramplen = 128
             , alpha=False
@@ -654,7 +654,7 @@ screen mysc():
             align (0.5, 0.5)
             
             # 保留你设置的白色30号密码提示
-            text "请输入密码":
+            text _("请输入密码"):
                 size 30
                 color "#FFFFFF"
                 xcenter 0.5
@@ -670,7 +670,7 @@ screen mysc():
                     ycenter 0.5
             
             # 保留你原来的验证按钮
-            textbutton "验证密码" action [
+            textbutton _("验证密码") action [
                 Function(verify_password)
             ] xcenter 0.5
 
@@ -701,8 +701,8 @@ screen password_result_screen(result, color):
         vbox:
             spacing 20
             align (0.5, 0.5)
-            text f"密码验证{result}！" size 22 color color xcenter 0.5
-            textbutton "关闭" action Hide("password_result_screen") xcenter 0.5
+            text (_("密码验证{result}！").format(result=_(result))) size 22 color color xcenter 0.5
+            textbutton _("关闭") action Hide("password_result_screen") xcenter 0.5
 
 
 
@@ -722,9 +722,9 @@ screen password_result_screen(result, color):
 
 ### 自定义 下雪——————————————————————————————————————————————————————————————————————————
 ## 有图版 定义3张雪花
-# image snowA = SnowBlossom("images/snow1.png", count=80, xspeed=(10, 50),yspeed=(50, 100),start=10, fast=False,horizontal=False)
-# image snowB = SnowBlossom("images/snow2.png", count=90, xspeed=(50, 100),yspeed=(80, 120),start=5, fast=False,horizontal=False)
-# image snowC = SnowBlossom("images/snow3.png", count=7, xspeed=(15, 50),yspeed=(100, 200),start=2, fast=False,horizontal=False)
+# image snowA = SnowBlossom("images/snow1.webp", count=80, xspeed=(10, 50),yspeed=(50, 100),start=10, fast=False,horizontal=False)
+# image snowB = SnowBlossom("images/snow2.webp", count=90, xspeed=(50, 100),yspeed=(80, 120),start=5, fast=False,horizontal=False)
+# image snowC = SnowBlossom("images/snow3.webp", count=7, xspeed=(15, 50),yspeed=(100, 200),start=2, fast=False,horizontal=False)
 ## 直接绘制版 
 init python:
     import pygame
@@ -766,7 +766,7 @@ image snow_dot_large = SnowDot(size=7)   # 大雪花（7像素）
 
 # 定义雪花飘落效果（完全保留你原来的参数）
 image snowA = SnowBlossom(
-    "snow_dot_small",  # 替换snow1.png
+    "snow_dot_small",  # 替换snow1.webp
     count=80, 
     xspeed=(10, 50),
     yspeed=(50, 100),
@@ -775,7 +775,7 @@ image snowA = SnowBlossom(
     horizontal=False
 )
 image snowB = SnowBlossom(
-    "snow_dot_medium", # 替换snow2.png
+    "snow_dot_medium", # 替换snow2.webp
     count=90, 
     xspeed=(50, 100),
     yspeed=(80, 120),
@@ -784,7 +784,7 @@ image snowB = SnowBlossom(
     horizontal=False
 )
 image snowC = SnowBlossom(
-    "snow_dot_large",  # 替换snow3.png
+    "snow_dot_large",  # 替换snow3.webp
     count=7, 
     xspeed=(15, 50),
     yspeed=(100, 200),
@@ -833,37 +833,37 @@ image snowC = SnowBlossom(
 
 ### 崩溃文字随机位置——————————————————————————————————————————————————————————————————
 ## 红色自白
-image Text_botherMe = "images/gallery/cg4_breakdown/Red_Confession/BeiFanWo.png"                   # 红色自白 别烦我！
-image Text_cantBeFriends = "images/gallery/cg4_breakdown/Red_Confession/BuNengJiXuZuoPengYouMa.png" # 红色自白 不能继续做朋友吗？
-image Text_lifetimeFriend = "images/gallery/cg4_breakdown/Red_Confession/BuShiShuoZuoYiBeiZi.png"   # 红色自白 不是说要做一辈子的好朋友吗？
-image Text_myFault = "images/gallery/cg4_breakdown/Red_Confession/DouShiWoDeCuo.png"                # 红色自白 都是我的错
-image Text_sorry = "images/gallery/cg4_breakdown/Red_Confession/DuiBuQi.png"                       # 红色自白 对不起……
-image Text_asExpected = "images/gallery/cg4_breakdown/Red_Confession/GuoRanNe.png"                  # 红色自白 果然呢
-image Text_soHappy = "images/gallery/cg4_breakdown/Red_Confession/HaoKaiXin.png"                   # 红色自白 好开心
-image Text_soPainful = "images/gallery/cg4_breakdown/Red_Confession/HaoTongKu.png"                 # 红色自白 好痛苦！
-image Text_lookAtMe = "images/gallery/cg4_breakdown/Red_Confession/KanKanWo.png"                   # 红色自白 看看我
-image Text_linlin = "images/gallery/cg4_breakdown/Red_Confession/LinLin.png"                       # 红色自白 林林…
-image Text_youChanged = "images/gallery/cg4_breakdown/Red_Confession/NiBianLe.png"                 # 红色自白 你变了
-image Text_killMe = "images/gallery/cg4_breakdown/Red_Confession/ShaLeWo.png"                      # 红色自白 杀了我
-image Text_yourFault = "images/gallery/cg4_breakdown/Red_Confession/ShiNiDeCuo.png"                # 红色自白 是你的错
-image Text_whyLeaveMe = "images/gallery/cg4_breakdown/Red_Confession/WeiShenMeLiKaiWo.png"         # 红色自白 为什么为什么离开我
-image Text_hateYou = "images/gallery/cg4_breakdown/Red_Confession/WoTaoYanNi.png"                 # 红色自白 我讨厌你！
-image Text_loveYou = "images/gallery/cg4_breakdown/Red_Confession/WoXiHuanNi.png"                 # 红色自白 我喜欢你！
-image Text_knewItAll = "images/gallery/cg4_breakdown/Red_Confession/WoZaoJiuZhiDaoLe.png"          # 红色自白 我早就知道了
-image Text_whatToDo = "images/gallery/cg4_breakdown/Red_Confession/ZenMeBanZenMeBan.png"          # 红色自白 怎么办怎么办…
+image Text_botherMe = "images/gallery/cg4_breakdown/Red_Confession/BeiFanWo.webp"                   # 红色自白 别烦我！
+image Text_cantBeFriends = "images/gallery/cg4_breakdown/Red_Confession/BuNengJiXuZuoPengYouMa.webp" # 红色自白 不能继续做朋友吗？
+image Text_lifetimeFriend = "images/gallery/cg4_breakdown/Red_Confession/BuShiShuoZuoYiBeiZi.webp"   # 红色自白 不是说要做一辈子的好朋友吗？
+image Text_myFault = "images/gallery/cg4_breakdown/Red_Confession/DouShiWoDeCuo.webp"                # 红色自白 都是我的错
+image Text_sorry = "images/gallery/cg4_breakdown/Red_Confession/DuiBuQi.webp"                       # 红色自白 对不起……
+image Text_asExpected = "images/gallery/cg4_breakdown/Red_Confession/GuoRanNe.webp"                  # 红色自白 果然呢
+image Text_soHappy = "images/gallery/cg4_breakdown/Red_Confession/HaoKaiXin.webp"                   # 红色自白 好开心
+image Text_soPainful = "images/gallery/cg4_breakdown/Red_Confession/HaoTongKu.webp"                 # 红色自白 好痛苦！
+image Text_lookAtMe = "images/gallery/cg4_breakdown/Red_Confession/KanKanWo.webp"                   # 红色自白 看看我
+image Text_linlin = "images/gallery/cg4_breakdown/Red_Confession/LinLin.webp"                       # 红色自白 林林…
+image Text_youChanged = "images/gallery/cg4_breakdown/Red_Confession/NiBianLe.webp"                 # 红色自白 你变了
+image Text_killMe = "images/gallery/cg4_breakdown/Red_Confession/ShaLeWo.webp"                      # 红色自白 杀了我
+image Text_yourFault = "images/gallery/cg4_breakdown/Red_Confession/ShiNiDeCuo.webp"                # 红色自白 是你的错
+image Text_whyLeaveMe = "images/gallery/cg4_breakdown/Red_Confession/WeiShenMeLiKaiWo.webp"         # 红色自白 为什么为什么离开我
+image Text_hateYou = "images/gallery/cg4_breakdown/Red_Confession/WoTaoYanNi.webp"                 # 红色自白 我讨厌你！
+image Text_loveYou = "images/gallery/cg4_breakdown/Red_Confession/WoXiHuanNi.webp"                 # 红色自白 我喜欢你！
+image Text_knewItAll = "images/gallery/cg4_breakdown/Red_Confession/WoZaoJiuZhiDaoLe.webp"          # 红色自白 我早就知道了
+image Text_whatToDo = "images/gallery/cg4_breakdown/Red_Confession/ZenMeBanZenMeBan.webp"          # 红色自白 怎么办怎么办…
 ## 绿色林林
-image Text_ahWhatIsThisForMe = "images/gallery/cg4_breakdown/Green_Linlin/AANiShuoZheShiGeiWoDe.png" # 绿色林林 啊啊你说这是给我的！？
-image Text_teachMe = "images/gallery/cg4_breakdown/Green_Linlin/JiaoJiaoWoBei.png"                  # 绿色林林 教教我呗
-image Text_onlyWithYou = "images/gallery/cg4_breakdown/Green_Linlin/ZhiHeNiYiGeRenQu.png"           # 绿色林林 嗯～只和你一个人去
-image Text_youAreSoCute = "images/gallery/cg4_breakdown/Green_Linlin/NiHaoKeAiA.png"               # 绿色林林 你好可爱啊
-image Text_areYouNotFeelingWell = "images/gallery/cg4_breakdown/Green_Linlin/NiShenTiBuShuFu.png"  # 绿色林林 你身体不舒服么？
-image Text_whatIsYourZodiac = "images/gallery/cg4_breakdown/Green_Linlin/NiShiShenMeXingZuo.png"    # 绿色林林 你是什么星座呀
-image Text_whyNotStartSchool = "images/gallery/cg4_breakdown/Green_Linlin/WeiShenMeMeiKaiXue.png"   # 绿色林林 为什么还没开学…我好想你
-image Text_xiaoYuWhatDoYouLike = "images/gallery/cg4_breakdown/Green_Linlin/XiaoYuXiHuanShenMe.png" # 绿色林林 小渔你喜欢什么呀？
-image Text_yuXiao = "images/gallery/cg4_breakdown/Green_Linlin/YuXiao.png"                         # 绿色林林 !! 玉晓 !!
-image Text_yuXiaoXiaoYu = "images/gallery/cg4_breakdown/Green_Linlin/YuXiaoXiaoYu.png"             # 绿色林林 玉晓～小玉～
+image Text_ahWhatIsThisForMe = "images/gallery/cg4_breakdown/Green_Linlin/AANiShuoZheShiGeiWoDe.webp" # 绿色林林 啊啊你说这是给我的！？
+image Text_teachMe = "images/gallery/cg4_breakdown/Green_Linlin/JiaoJiaoWoBei.webp"                  # 绿色林林 教教我呗
+image Text_onlyWithYou = "images/gallery/cg4_breakdown/Green_Linlin/ZhiHeNiYiGeRenQu.webp"           # 绿色林林 嗯～只和你一个人去
+image Text_youAreSoCute = "images/gallery/cg4_breakdown/Green_Linlin/NiHaoKeAiA.webp"               # 绿色林林 你好可爱啊
+image Text_areYouNotFeelingWell = "images/gallery/cg4_breakdown/Green_Linlin/NiShenTiBuShuFu.webp"  # 绿色林林 你身体不舒服么？
+image Text_whatIsYourZodiac = "images/gallery/cg4_breakdown/Green_Linlin/NiShiShenMeXingZuo.webp"    # 绿色林林 你是什么星座呀
+image Text_whyNotStartSchool = "images/gallery/cg4_breakdown/Green_Linlin/WeiShenMeMeiKaiXue.webp"   # 绿色林林 为什么还没开学…我好想你
+image Text_xiaoYuWhatDoYouLike = "images/gallery/cg4_breakdown/Green_Linlin/XiaoYuXiHuanShenMe.webp" # 绿色林林 小渔你喜欢什么呀？
+image Text_yuXiao = "images/gallery/cg4_breakdown/Green_Linlin/YuXiao.webp"                         # 绿色林林 !! 玉晓 !!
+image Text_yuXiaoXiaoYu = "images/gallery/cg4_breakdown/Green_Linlin/YuXiaoXiaoYu.webp"             # 绿色林林 玉晓～小玉～
 ## 人物崩溃
-image Role_breakdow = "images/gallery/cg4_breakdown/BengKui.png"                                   # 人物崩溃
+image Role_breakdow = "images/gallery/cg4_breakdown/BengKui.webp"                                   # 人物崩溃
 
 # 定义游戏分辨率为 1920x1080
 define config.screen_width = 1920

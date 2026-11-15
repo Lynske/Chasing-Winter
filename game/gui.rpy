@@ -54,11 +54,9 @@ define gui.interface_text_color = '#ffffff'
 ## 字体和字体大小 #####################################################################
 
 ## 游戏内文本使用的字体。
-#define gui.text_font = "fusion-pixel-12px-monospaced-zh_hans.ttf" #像素字
 define gui.text_font = "font/SourceHanSerifCN-Regular-1.otf" #思源宋体 常规
 
 ## 角色名称使用的字体。
-#define gui.name_text_font = "fusion-pixel-12px-monospaced-zh_hans.ttf" #像素字
 define gui.name_text_font = "font/SourceHanSerifCN-Bold-2.otf" #思源宋体 常规
 #改变字体颜色
 define gui.name_text_color = "#ffffff"
@@ -69,7 +67,6 @@ define gui.name_text_outlines = [ (6, "#000000", 0, 0) ]
 #define gui.name_text_style = style.namebox_text
 
 ## 游戏外文本使用的字体。
-#define gui.interface_text_font = "fusion-pixel-12px-monospaced-zh_hans.ttf" #像素字
 # define gui.interface_text_font = "font/SourceHanSerifCN-Regular-1.otf" #思源宋体 常规
 define gui.interface_text_font = "font/SourceHanSerifCN-Bold-2.otf" #思源宋体 加粗
 
@@ -95,9 +92,10 @@ define gui.title_text_size = 0 #默认75
 ## 标题和游戏菜单 #####################################################################
 
 ## 标题菜单和游戏菜单使用的图像。
-# define gui.main_menu_background = "gui/main_menu.png"
-define gui.main_menu_background = Movie(play="gui/zhudong_dongtai.webm",loop=True,size=(1920, 1080))
-define gui.game_menu_background = "gui/game_menu.png"
+# define gui.main_menu_background = "gui/main_menu.webp"
+# define gui.main_menu_background = Movie(play="gui/zhudong_dongtai.webm",loop=True,size=(1920, 1080))
+define gui.main_menu_background = "gui/3main_menu.webp"
+define gui.game_menu_background = Solid("#0008")
 
 
 ## 对话 ##########################################################################
@@ -410,7 +408,7 @@ define gui.language = "unicode"
 
 style root:
     # 手机/平板/电脑 通用的默认背景图，替换成你的图片路径+名字即可
-    background "images/sreen_2/FullScreen_ThinkingBird.png"
+    background "images/sreen_2/FullScreen_ThinkingBird.webp"
     # 背景图的显示规则：铺满全屏，不变形、不留黑边（移动端必加！）
     xfill True
     yfill True
